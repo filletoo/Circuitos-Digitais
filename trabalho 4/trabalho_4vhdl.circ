@@ -1,0 +1,1903 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="4.0"/>
+    <appear>
+      <rect height="3" stroke="none" width="10" x="50" y="59"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="64"/>
+      <rect height="3" stroke="none" width="10" x="50" y="79"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="84"/>
+      <rect height="3" stroke="none" width="10" x="50" y="99"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="104"/>
+      <rect height="3" stroke="none" width="10" x="50" y="119"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="124"/>
+      <rect height="3" stroke="none" width="10" x="50" y="139"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="144"/>
+      <rect height="3" stroke="none" width="10" x="50" y="159"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="164"/>
+      <rect height="3" stroke="none" width="10" x="50" y="179"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="184"/>
+      <rect height="3" stroke="none" width="10" x="50" y="199"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="204"/>
+      <rect height="3" stroke="none" width="10" x="50" y="219"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="224"/>
+      <rect height="3" stroke="none" width="10" x="50" y="239"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="244"/>
+      <rect height="3" stroke="none" width="10" x="50" y="259"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="264"/>
+      <rect height="3" stroke="none" width="10" x="50" y="279"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="284"/>
+      <rect height="3" stroke="none" width="10" x="50" y="299"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="304"/>
+      <rect height="3" stroke="none" width="10" x="50" y="319"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="324"/>
+      <rect height="3" stroke="none" width="10" x="50" y="339"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="344"/>
+      <rect height="3" stroke="none" width="10" x="50" y="359"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="364"/>
+      <rect height="3" stroke="none" width="10" x="50" y="379"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="384"/>
+      <rect height="3" stroke="none" width="10" x="50" y="399"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="404"/>
+      <rect height="3" stroke="none" width="10" x="50" y="419"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="424"/>
+      <rect height="4" stroke="none" width="10" x="50" y="438"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="444"/>
+      <rect height="3" stroke="none" width="10" x="50" y="459"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="464"/>
+      <rect height="3" stroke="none" width="10" x="50" y="479"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="484"/>
+      <rect height="3" stroke="none" width="10" x="50" y="499"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="504"/>
+      <rect height="3" stroke="none" width="10" x="50" y="519"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="524"/>
+      <rect height="3" stroke="none" width="10" x="50" y="539"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="544"/>
+      <rect height="3" stroke="none" width="10" x="50" y="559"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="564"/>
+      <rect height="3" stroke="none" width="10" x="50" y="579"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="584"/>
+      <rect height="3" stroke="none" width="10" x="50" y="599"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="604"/>
+      <rect height="3" stroke="none" width="10" x="50" y="619"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="624"/>
+      <rect height="3" stroke="none" width="10" x="50" y="639"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="644"/>
+      <rect height="3" stroke="none" width="10" x="50" y="659"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="664"/>
+      <rect height="3" stroke="none" width="10" x="50" y="679"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="684"/>
+      <rect height="3" stroke="none" width="10" x="50" y="699"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="704"/>
+      <rect height="3" stroke="none" width="10" x="50" y="719"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="724"/>
+      <rect height="3" stroke="none" width="10" x="50" y="739"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="744"/>
+      <rect height="3" stroke="none" width="10" x="50" y="759"/>
+      <text dominant-baseline="alphabetic" font-family="Dialog" font-size="12" text-anchor="start" x="65" y="764"/>
+      <rect height="20" stroke="none" width="200" x="60" y="770"/>
+      <rect fill="none" height="740" stroke="#000000" stroke-width="2" width="200" x="60" y="50"/>
+      <text dominant-baseline="alphabetic" fill="#ffffff" font-family="Dialog" font-size="14" font-weight="bold" text-anchor="middle" x="160" y="784">main</text>
+      <circ-anchor facing="east" x="50" y="60"/>
+      <circ-port dir="in" pin="100,140" x="50" y="60"/>
+      <circ-port dir="in" pin="100,290" x="50" y="460"/>
+      <circ-port dir="in" pin="120,140" x="50" y="80"/>
+      <circ-port dir="in" pin="120,290" x="50" y="480"/>
+      <circ-port dir="in" pin="140,140" x="50" y="100"/>
+      <circ-port dir="in" pin="140,290" x="50" y="500"/>
+      <circ-port dir="in" pin="160,140" x="50" y="120"/>
+      <circ-port dir="in" pin="160,290" x="50" y="520"/>
+      <circ-port dir="in" pin="180,140" x="50" y="140"/>
+      <circ-port dir="in" pin="180,290" x="50" y="540"/>
+      <circ-port dir="in" pin="200,140" x="50" y="160"/>
+      <circ-port dir="in" pin="200,290" x="50" y="560"/>
+      <circ-port dir="in" pin="220,140" x="50" y="180"/>
+      <circ-port dir="in" pin="220,290" x="50" y="580"/>
+      <circ-port dir="in" pin="240,140" x="50" y="200"/>
+      <circ-port dir="in" pin="240,290" x="50" y="600"/>
+      <circ-port dir="in" pin="260,140" x="50" y="220"/>
+      <circ-port dir="in" pin="260,290" x="50" y="620"/>
+      <circ-port dir="in" pin="280,140" x="50" y="240"/>
+      <circ-port dir="in" pin="280,290" x="50" y="640"/>
+      <circ-port dir="in" pin="300,140" x="50" y="260"/>
+      <circ-port dir="in" pin="300,290" x="50" y="660"/>
+      <circ-port dir="in" pin="320,140" x="50" y="280"/>
+      <circ-port dir="in" pin="320,290" x="50" y="680"/>
+      <circ-port dir="in" pin="340,140" x="50" y="300"/>
+      <circ-port dir="in" pin="340,290" x="50" y="700"/>
+      <circ-port dir="in" pin="350,410" x="50" y="380"/>
+      <circ-port dir="in" pin="350,430" x="50" y="400"/>
+      <circ-port dir="in" pin="350,450" x="50" y="420"/>
+      <circ-port dir="in" pin="350,470" x="50" y="440"/>
+      <circ-port dir="in" pin="360,140" x="50" y="320"/>
+      <circ-port dir="in" pin="360,290" x="50" y="720"/>
+      <circ-port dir="in" pin="380,140" x="50" y="340"/>
+      <circ-port dir="in" pin="380,290" x="50" y="740"/>
+      <circ-port dir="in" pin="400,140" x="50" y="360"/>
+      <circ-port dir="in" pin="400,290" x="50" y="760"/>
+    </appear>
+    <comp lib="0" loc="(100,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(100,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="0" loc="(100,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(100,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" loc="(110,1540)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(110,1580)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="prt"/>
+    </comp>
+    <comp lib="0" loc="(110,1620)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="mux0"/>
+    </comp>
+    <comp lib="0" loc="(110,1660)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A0"/>
+    </comp>
+    <comp lib="0" loc="(110,1700)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A2"/>
+    </comp>
+    <comp lib="0" loc="(110,1740)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A4"/>
+    </comp>
+    <comp lib="0" loc="(110,1780)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A6"/>
+    </comp>
+    <comp lib="0" loc="(110,1820)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A8"/>
+    </comp>
+    <comp lib="0" loc="(110,1860)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(110,1900)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="C"/>
+    </comp>
+    <comp lib="0" loc="(110,1940)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="E"/>
+    </comp>
+    <comp lib="0" loc="(110,1980)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B0"/>
+    </comp>
+    <comp lib="0" loc="(110,2020)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B2"/>
+    </comp>
+    <comp lib="0" loc="(110,2060)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B4"/>
+    </comp>
+    <comp lib="0" loc="(110,2100)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B6"/>
+    </comp>
+    <comp lib="0" loc="(110,2140)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B8"/>
+    </comp>
+    <comp lib="0" loc="(110,2180)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BA"/>
+    </comp>
+    <comp lib="0" loc="(110,2220)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BC"/>
+    </comp>
+    <comp lib="0" loc="(110,2260)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BE"/>
+    </comp>
+    <comp lib="0" loc="(120,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A1"/>
+    </comp>
+    <comp lib="0" loc="(120,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(120,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="0" loc="(120,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(140,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(140,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A2"/>
+    </comp>
+    <comp lib="0" loc="(140,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(140,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B2"/>
+    </comp>
+    <comp lib="0" loc="(160,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A3"/>
+    </comp>
+    <comp lib="0" loc="(160,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(160,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B3"/>
+    </comp>
+    <comp lib="0" loc="(160,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(180,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(180,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A4"/>
+    </comp>
+    <comp lib="0" loc="(180,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(180,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B4"/>
+    </comp>
+    <comp lib="0" loc="(200,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A5"/>
+    </comp>
+    <comp lib="0" loc="(200,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(200,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B5"/>
+    </comp>
+    <comp lib="0" loc="(200,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(220,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(220,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A6"/>
+    </comp>
+    <comp lib="0" loc="(220,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(220,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B6"/>
+    </comp>
+    <comp lib="0" loc="(240,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A7"/>
+    </comp>
+    <comp lib="0" loc="(240,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(240,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B7"/>
+    </comp>
+    <comp lib="0" loc="(240,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(260,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(260,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A8"/>
+    </comp>
+    <comp lib="0" loc="(260,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(260,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B8"/>
+    </comp>
+    <comp lib="0" loc="(280,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A9"/>
+    </comp>
+    <comp lib="0" loc="(280,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(280,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B9"/>
+    </comp>
+    <comp lib="0" loc="(280,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(300,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(300,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="A"/>
+    </comp>
+    <comp lib="0" loc="(300,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(300,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BA"/>
+    </comp>
+    <comp lib="0" loc="(320,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(320,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(320,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BB"/>
+    </comp>
+    <comp lib="0" loc="(320,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(330,1540)" name="Tunnel">
+      <a name="label" val="a"/>
+    </comp>
+    <comp lib="0" loc="(330,1580)" name="Tunnel">
+      <a name="label" val="c"/>
+    </comp>
+    <comp lib="0" loc="(330,1620)" name="Tunnel">
+      <a name="label" val="e"/>
+    </comp>
+    <comp lib="0" loc="(330,1660)" name="Tunnel">
+      <a name="label" val="g"/>
+    </comp>
+    <comp lib="0" loc="(330,1700)" name="Tunnel">
+      <a name="label" val="bb"/>
+    </comp>
+    <comp lib="0" loc="(330,1740)" name="Tunnel">
+      <a name="label" val="bd"/>
+    </comp>
+    <comp lib="0" loc="(330,1780)" name="Tunnel">
+      <a name="label" val="bf"/>
+    </comp>
+    <comp lib="0" loc="(330,1820)" name="Tunnel">
+      <a name="label" val="na"/>
+    </comp>
+    <comp lib="0" loc="(330,1860)" name="Tunnel">
+      <a name="label" val="nc"/>
+    </comp>
+    <comp lib="0" loc="(330,1900)" name="Tunnel">
+      <a name="label" val="ne"/>
+    </comp>
+    <comp lib="0" loc="(330,1940)" name="Tunnel">
+      <a name="label" val="ng"/>
+    </comp>
+    <comp lib="0" loc="(330,1980)" name="Tunnel">
+      <a name="label" val="nbb"/>
+    </comp>
+    <comp lib="0" loc="(330,2020)" name="Tunnel">
+      <a name="label" val="nbd"/>
+    </comp>
+    <comp lib="0" loc="(330,2060)" name="Tunnel">
+      <a name="label" val="nbf"/>
+    </comp>
+    <comp lib="0" loc="(330,2100)" name="Tunnel">
+      <a name="label" val="ma"/>
+    </comp>
+    <comp lib="0" loc="(330,2140)" name="Tunnel">
+      <a name="label" val="mc"/>
+    </comp>
+    <comp lib="0" loc="(330,2180)" name="Tunnel">
+      <a name="label" val="me"/>
+    </comp>
+    <comp lib="0" loc="(330,2220)" name="Tunnel">
+      <a name="label" val="mg"/>
+    </comp>
+    <comp lib="0" loc="(330,2260)" name="Tunnel">
+      <a name="label" val="mbb"/>
+    </comp>
+    <comp lib="0" loc="(330,2300)" name="Tunnel">
+      <a name="label" val="mbd"/>
+    </comp>
+    <comp lib="0" loc="(330,2340)" name="Tunnel">
+      <a name="label" val="mbf"/>
+    </comp>
+    <comp lib="0" loc="(340,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(340,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="C"/>
+    </comp>
+    <comp lib="0" loc="(340,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(340,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BC"/>
+    </comp>
+    <comp lib="0" loc="(340,500)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mux1"/>
+    </comp>
+    <comp lib="0" loc="(350,390)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(350,390)" name="Tunnel">
+      <a name="label" val="clk"/>
+    </comp>
+    <comp lib="0" loc="(350,410)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(350,430)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(350,430)" name="Tunnel">
+      <a name="label" val="prt"/>
+    </comp>
+    <comp lib="0" loc="(350,450)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+    </comp>
+    <comp lib="0" loc="(350,470)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="width" val="2"/>
+    </comp>
+    <comp lib="0" loc="(350,470)" name="Splitter">
+      <a name="facing" val="south"/>
+    </comp>
+    <comp lib="0" loc="(360,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="D"/>
+    </comp>
+    <comp lib="0" loc="(360,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(360,1560)" name="Tunnel">
+      <a name="label" val="b"/>
+    </comp>
+    <comp lib="0" loc="(360,1600)" name="Tunnel">
+      <a name="label" val="d"/>
+    </comp>
+    <comp lib="0" loc="(360,1640)" name="Tunnel">
+      <a name="label" val="f"/>
+    </comp>
+    <comp lib="0" loc="(360,1680)" name="Tunnel">
+      <a name="label" val="ba"/>
+    </comp>
+    <comp lib="0" loc="(360,1720)" name="Tunnel">
+      <a name="label" val="bc"/>
+    </comp>
+    <comp lib="0" loc="(360,1760)" name="Tunnel">
+      <a name="label" val="be"/>
+    </comp>
+    <comp lib="0" loc="(360,1800)" name="Tunnel">
+      <a name="label" val="bg"/>
+    </comp>
+    <comp lib="0" loc="(360,1840)" name="Tunnel">
+      <a name="label" val="nb"/>
+    </comp>
+    <comp lib="0" loc="(360,1880)" name="Tunnel">
+      <a name="label" val="nd"/>
+    </comp>
+    <comp lib="0" loc="(360,1920)" name="Tunnel">
+      <a name="label" val="nf"/>
+    </comp>
+    <comp lib="0" loc="(360,2120)" name="Tunnel">
+      <a name="label" val="mb"/>
+    </comp>
+    <comp lib="0" loc="(360,2160)" name="Tunnel">
+      <a name="label" val="md"/>
+    </comp>
+    <comp lib="0" loc="(360,2200)" name="Tunnel">
+      <a name="label" val="mf"/>
+    </comp>
+    <comp lib="0" loc="(360,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BD"/>
+    </comp>
+    <comp lib="0" loc="(360,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(370,1960)" name="Tunnel">
+      <a name="label" val="nba"/>
+    </comp>
+    <comp lib="0" loc="(370,2000)" name="Tunnel">
+      <a name="label" val="nbc"/>
+    </comp>
+    <comp lib="0" loc="(370,2040)" name="Tunnel">
+      <a name="label" val="nbe"/>
+    </comp>
+    <comp lib="0" loc="(370,2080)" name="Tunnel">
+      <a name="label" val="nbg"/>
+    </comp>
+    <comp lib="0" loc="(380,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(380,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="E"/>
+    </comp>
+    <comp lib="0" loc="(380,2240)" name="Tunnel">
+      <a name="label" val="mba"/>
+    </comp>
+    <comp lib="0" loc="(380,2280)" name="Tunnel">
+      <a name="label" val="mbc"/>
+    </comp>
+    <comp lib="0" loc="(380,2320)" name="Tunnel">
+      <a name="label" val="mbe"/>
+    </comp>
+    <comp lib="0" loc="(380,2360)" name="Tunnel">
+      <a name="label" val="mbg"/>
+    </comp>
+    <comp lib="0" loc="(380,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(380,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BE"/>
+    </comp>
+    <comp lib="0" loc="(380,410)" name="Tunnel">
+      <a name="label" val="clear"/>
+    </comp>
+    <comp lib="0" loc="(380,450)" name="Tunnel">
+      <a name="label" val="dir"/>
+    </comp>
+    <comp lib="0" loc="(390,500)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mux0"/>
+    </comp>
+    <comp lib="0" loc="(400,110)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="F"/>
+    </comp>
+    <comp lib="0" loc="(400,140)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(400,260)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="BF"/>
+    </comp>
+    <comp lib="0" loc="(400,290)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="north"/>
+    </comp>
+    <comp lib="0" loc="(470,150)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="ne"/>
+    </comp>
+    <comp lib="0" loc="(470,270)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mg"/>
+    </comp>
+    <comp lib="0" loc="(470,350)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="me"/>
+    </comp>
+    <comp lib="0" loc="(470,70)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="ng"/>
+    </comp>
+    <comp lib="0" loc="(490,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="nd"/>
+    </comp>
+    <comp lib="0" loc="(490,240)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mf"/>
+    </comp>
+    <comp lib="0" loc="(490,380)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="md"/>
+    </comp>
+    <comp lib="0" loc="(490,40)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nf"/>
+    </comp>
+    <comp lib="0" loc="(50,1600)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="dir"/>
+    </comp>
+    <comp lib="0" loc="(50,1640)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="mux1"/>
+    </comp>
+    <comp lib="0" loc="(510,150)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="nc"/>
+    </comp>
+    <comp lib="0" loc="(510,270)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="ma"/>
+    </comp>
+    <comp lib="0" loc="(510,350)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mc"/>
+    </comp>
+    <comp lib="0" loc="(510,70)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="na"/>
+    </comp>
+    <comp lib="0" loc="(530,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mb"/>
+    </comp>
+    <comp lib="0" loc="(530,90)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nb"/>
+    </comp>
+    <comp lib="0" loc="(590,150)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="nbe"/>
+    </comp>
+    <comp lib="0" loc="(590,270)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mbg"/>
+    </comp>
+    <comp lib="0" loc="(590,350)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mbe"/>
+    </comp>
+    <comp lib="0" loc="(590,70)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nbg"/>
+    </comp>
+    <comp lib="0" loc="(610,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="nbd"/>
+    </comp>
+    <comp lib="0" loc="(610,240)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mbf"/>
+    </comp>
+    <comp lib="0" loc="(610,380)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mbd"/>
+    </comp>
+    <comp lib="0" loc="(610,40)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nbf"/>
+    </comp>
+    <comp lib="0" loc="(630,150)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="nbc"/>
+    </comp>
+    <comp lib="0" loc="(630,270)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mba"/>
+    </comp>
+    <comp lib="0" loc="(630,350)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="mbc"/>
+    </comp>
+    <comp lib="0" loc="(630,70)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nba"/>
+    </comp>
+    <comp lib="0" loc="(650,290)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="mbb"/>
+    </comp>
+    <comp lib="0" loc="(650,90)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="nbb"/>
+    </comp>
+    <comp lib="0" loc="(70,2000)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B1"/>
+    </comp>
+    <comp lib="0" loc="(70,2040)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B3"/>
+    </comp>
+    <comp lib="0" loc="(70,2080)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B5"/>
+    </comp>
+    <comp lib="0" loc="(70,2120)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B7"/>
+    </comp>
+    <comp lib="0" loc="(70,2160)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B9"/>
+    </comp>
+    <comp lib="0" loc="(70,2200)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BB"/>
+    </comp>
+    <comp lib="0" loc="(70,2240)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BD"/>
+    </comp>
+    <comp lib="0" loc="(70,2280)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="BF"/>
+    </comp>
+    <comp lib="0" loc="(780,170)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="g"/>
+    </comp>
+    <comp lib="0" loc="(780,250)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="e"/>
+    </comp>
+    <comp lib="0" loc="(80,1560)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="clear"/>
+    </comp>
+    <comp lib="0" loc="(80,1680)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A1"/>
+    </comp>
+    <comp lib="0" loc="(80,1720)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A3"/>
+    </comp>
+    <comp lib="0" loc="(80,1760)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A5"/>
+    </comp>
+    <comp lib="0" loc="(80,1800)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A7"/>
+    </comp>
+    <comp lib="0" loc="(80,1840)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="A9"/>
+    </comp>
+    <comp lib="0" loc="(80,1880)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="B"/>
+    </comp>
+    <comp lib="0" loc="(80,1920)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="D"/>
+    </comp>
+    <comp lib="0" loc="(80,1960)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="F"/>
+    </comp>
+    <comp lib="0" loc="(800,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="f"/>
+    </comp>
+    <comp lib="0" loc="(800,280)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="d"/>
+    </comp>
+    <comp lib="0" loc="(820,170)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="a"/>
+    </comp>
+    <comp lib="0" loc="(820,250)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="c"/>
+    </comp>
+    <comp lib="0" loc="(840,190)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="b"/>
+    </comp>
+    <comp lib="0" loc="(900,170)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="bg"/>
+    </comp>
+    <comp lib="0" loc="(900,250)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="be"/>
+    </comp>
+    <comp lib="0" loc="(920,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="bf"/>
+    </comp>
+    <comp lib="0" loc="(920,280)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="bd"/>
+    </comp>
+    <comp lib="0" loc="(940,170)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="ba"/>
+    </comp>
+    <comp lib="0" loc="(940,250)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="bc"/>
+    </comp>
+    <comp lib="0" loc="(960,190)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="bb"/>
+    </comp>
+    <comp lib="6" loc="(480,280)" name="7-Segment Display"/>
+    <comp lib="6" loc="(480,80)" name="7-Segment Display"/>
+    <comp lib="6" loc="(600,280)" name="7-Segment Display"/>
+    <comp lib="6" loc="(600,80)" name="7-Segment Display"/>
+    <comp lib="6" loc="(790,180)" name="7-Segment Display"/>
+    <comp lib="6" loc="(910,180)" name="7-Segment Display"/>
+    <comp lib="9" loc="(100,195)" name="Text">
+      <a name="text" val="0"/>
+    </comp>
+    <comp lib="9" loc="(100,345)" name="Text">
+      <a name="text" val="0"/>
+    </comp>
+    <comp lib="9" loc="(115,345)" name="Text">
+      <a name="text" val="1"/>
+    </comp>
+    <comp lib="9" loc="(120,195)" name="Text">
+      <a name="text" val="1"/>
+    </comp>
+    <comp lib="9" loc="(135,345)" name="Text">
+      <a name="text" val="2"/>
+    </comp>
+    <comp lib="9" loc="(140,195)" name="Text">
+      <a name="text" val="2"/>
+    </comp>
+    <comp lib="9" loc="(160,195)" name="Text">
+      <a name="text" val="3"/>
+    </comp>
+    <comp lib="9" loc="(160,345)" name="Text">
+      <a name="text" val="3"/>
+    </comp>
+    <comp lib="9" loc="(175,345)" name="Text">
+      <a name="text" val="4"/>
+    </comp>
+    <comp lib="9" loc="(180,195)" name="Text">
+      <a name="text" val="4"/>
+    </comp>
+    <comp lib="9" loc="(200,200)" name="Text">
+      <a name="text" val="5"/>
+    </comp>
+    <comp lib="9" loc="(200,350)" name="Text">
+      <a name="text" val="5"/>
+    </comp>
+    <comp lib="9" loc="(220,200)" name="Text">
+      <a name="text" val="6"/>
+    </comp>
+    <comp lib="9" loc="(220,350)" name="Text">
+      <a name="text" val="6"/>
+    </comp>
+    <comp lib="9" loc="(240,195)" name="Text">
+      <a name="text" val="7"/>
+    </comp>
+    <comp lib="9" loc="(240,345)" name="Text">
+      <a name="text" val="7"/>
+    </comp>
+    <comp lib="9" loc="(260,350)" name="Text">
+      <a name="text" val="8"/>
+    </comp>
+    <comp lib="9" loc="(265,200)" name="Text">
+      <a name="text" val="8"/>
+    </comp>
+    <comp lib="9" loc="(270,455)" name="Text">
+      <a name="text" val="direção"/>
+    </comp>
+    <comp lib="9" loc="(270,470)" name="Text">
+      <a name="text" val="menu"/>
+    </comp>
+    <comp lib="9" loc="(275,435)" name="Text">
+      <a name="text" val="presede"/>
+    </comp>
+    <comp lib="9" loc="(280,200)" name="Text">
+      <a name="text" val="9"/>
+    </comp>
+    <comp lib="9" loc="(280,350)" name="Text">
+      <a name="text" val="9"/>
+    </comp>
+    <comp lib="9" loc="(280,390)" name="Text">
+      <a name="text" val="clock"/>
+    </comp>
+    <comp lib="9" loc="(280,415)" name="Text">
+      <a name="text" val="clear"/>
+    </comp>
+    <comp lib="9" loc="(300,200)" name="Text">
+      <a name="text" val="A"/>
+    </comp>
+    <comp lib="9" loc="(300,350)" name="Text">
+      <a name="text" val="A"/>
+    </comp>
+    <comp lib="9" loc="(320,200)" name="Text">
+      <a name="text" val="B"/>
+    </comp>
+    <comp lib="9" loc="(320,350)" name="Text">
+      <a name="text" val="B"/>
+    </comp>
+    <comp lib="9" loc="(340,200)" name="Text">
+      <a name="text" val="C"/>
+    </comp>
+    <comp lib="9" loc="(340,350)" name="Text">
+      <a name="text" val="C"/>
+    </comp>
+    <comp lib="9" loc="(360,350)" name="Text">
+      <a name="text" val="D"/>
+    </comp>
+    <comp lib="9" loc="(365,200)" name="Text">
+      <a name="text" val="D"/>
+    </comp>
+    <comp lib="9" loc="(380,200)" name="Text">
+      <a name="text" val="E"/>
+    </comp>
+    <comp lib="9" loc="(380,350)" name="Text">
+      <a name="text" val="E"/>
+    </comp>
+    <comp lib="9" loc="(395,350)" name="Text">
+      <a name="text" val="F"/>
+    </comp>
+    <comp lib="9" loc="(40,140)" name="Text">
+      <a name="text" val="N"/>
+    </comp>
+    <comp lib="9" loc="(40,275)" name="Text">
+      <a name="text" val="M"/>
+    </comp>
+    <comp lib="9" loc="(400,200)" name="Text">
+      <a name="text" val="F"/>
+    </comp>
+    <comp lib="9" loc="(510,450)" name="Text">
+      <a name="text" val="descrição"/>
+    </comp>
+    <comp lib="9" loc="(540,475)" name="Text">
+      <a name="text" val="00 - contar de 0 - f"/>
+    </comp>
+    <comp lib="9" loc="(540,505)" name="Text">
+      <a name="text" val="01 - contar de 0 - 9"/>
+    </comp>
+    <comp lib="9" loc="(540,550)" name="Text">
+      <a name="text" val="11 - contar de M - N"/>
+    </comp>
+    <comp lib="9" loc="(640,525)" name="Text">
+      <a name="text" val="10 - contar de 0 - N ou N-0 se mudar a direção"/>
+    </comp>
+    <comp lib="9" loc="(795,340)" name="Text">
+      <a name="text" val="VHDL"/>
+    </comp>
+    <comp lib="9" loc="(900,360)" name="Text">
+      <a name="text" val="obs: de uma click rapido no clear ou prt pro dispaly ligar"/>
+    </comp>
+    <comp loc="(330,1540)" name="contador_plus"/>
+    <wire from="(120,110)" to="(120,140)"/>
+    <wire from="(120,260)" to="(120,290)"/>
+    <wire from="(160,110)" to="(160,140)"/>
+    <wire from="(160,260)" to="(160,290)"/>
+    <wire from="(200,110)" to="(200,140)"/>
+    <wire from="(200,260)" to="(200,290)"/>
+    <wire from="(240,110)" to="(240,140)"/>
+    <wire from="(240,260)" to="(240,290)"/>
+    <wire from="(280,110)" to="(280,140)"/>
+    <wire from="(280,260)" to="(280,290)"/>
+    <wire from="(320,110)" to="(320,140)"/>
+    <wire from="(320,260)" to="(320,290)"/>
+    <wire from="(330,1560)" to="(360,1560)"/>
+    <wire from="(330,1600)" to="(360,1600)"/>
+    <wire from="(330,1640)" to="(360,1640)"/>
+    <wire from="(330,1680)" to="(360,1680)"/>
+    <wire from="(330,1720)" to="(360,1720)"/>
+    <wire from="(330,1760)" to="(360,1760)"/>
+    <wire from="(330,1800)" to="(360,1800)"/>
+    <wire from="(330,1840)" to="(360,1840)"/>
+    <wire from="(330,1880)" to="(360,1880)"/>
+    <wire from="(330,1920)" to="(360,1920)"/>
+    <wire from="(330,1960)" to="(370,1960)"/>
+    <wire from="(330,2000)" to="(370,2000)"/>
+    <wire from="(330,2040)" to="(370,2040)"/>
+    <wire from="(330,2080)" to="(370,2080)"/>
+    <wire from="(330,2120)" to="(360,2120)"/>
+    <wire from="(330,2160)" to="(360,2160)"/>
+    <wire from="(330,2200)" to="(360,2200)"/>
+    <wire from="(330,2240)" to="(380,2240)"/>
+    <wire from="(330,2280)" to="(380,2280)"/>
+    <wire from="(330,2320)" to="(380,2320)"/>
+    <wire from="(330,2360)" to="(380,2360)"/>
+    <wire from="(340,490)" to="(340,500)"/>
+    <wire from="(340,490)" to="(360,490)"/>
+    <wire from="(350,410)" to="(380,410)"/>
+    <wire from="(350,450)" to="(380,450)"/>
+    <wire from="(360,110)" to="(360,140)"/>
+    <wire from="(360,260)" to="(360,290)"/>
+    <wire from="(370,490)" to="(390,490)"/>
+    <wire from="(390,490)" to="(390,500)"/>
+    <wire from="(400,110)" to="(400,140)"/>
+    <wire from="(400,260)" to="(400,290)"/>
+    <wire from="(470,150)" to="(480,150)"/>
+    <wire from="(470,270)" to="(480,270)"/>
+    <wire from="(470,350)" to="(480,350)"/>
+    <wire from="(470,70)" to="(480,70)"/>
+    <wire from="(480,140)" to="(480,150)"/>
+    <wire from="(480,270)" to="(480,280)"/>
+    <wire from="(480,340)" to="(480,350)"/>
+    <wire from="(480,70)" to="(480,80)"/>
+    <wire from="(490,140)" to="(490,180)"/>
+    <wire from="(490,240)" to="(490,280)"/>
+    <wire from="(490,340)" to="(490,380)"/>
+    <wire from="(490,40)" to="(490,80)"/>
+    <wire from="(50,1600)" to="(110,1600)"/>
+    <wire from="(50,1640)" to="(110,1640)"/>
+    <wire from="(500,140)" to="(500,150)"/>
+    <wire from="(500,150)" to="(510,150)"/>
+    <wire from="(500,270)" to="(500,280)"/>
+    <wire from="(500,270)" to="(510,270)"/>
+    <wire from="(500,340)" to="(500,350)"/>
+    <wire from="(500,350)" to="(510,350)"/>
+    <wire from="(500,70)" to="(500,80)"/>
+    <wire from="(500,70)" to="(510,70)"/>
+    <wire from="(510,280)" to="(520,280)"/>
+    <wire from="(510,80)" to="(520,80)"/>
+    <wire from="(520,280)" to="(520,290)"/>
+    <wire from="(520,290)" to="(530,290)"/>
+    <wire from="(520,80)" to="(520,90)"/>
+    <wire from="(520,90)" to="(530,90)"/>
+    <wire from="(590,150)" to="(600,150)"/>
+    <wire from="(590,270)" to="(600,270)"/>
+    <wire from="(590,350)" to="(600,350)"/>
+    <wire from="(590,70)" to="(600,70)"/>
+    <wire from="(600,140)" to="(600,150)"/>
+    <wire from="(600,270)" to="(600,280)"/>
+    <wire from="(600,340)" to="(600,350)"/>
+    <wire from="(600,70)" to="(600,80)"/>
+    <wire from="(610,140)" to="(610,180)"/>
+    <wire from="(610,240)" to="(610,280)"/>
+    <wire from="(610,340)" to="(610,380)"/>
+    <wire from="(610,40)" to="(610,80)"/>
+    <wire from="(620,140)" to="(620,150)"/>
+    <wire from="(620,150)" to="(630,150)"/>
+    <wire from="(620,270)" to="(620,280)"/>
+    <wire from="(620,270)" to="(630,270)"/>
+    <wire from="(620,340)" to="(620,350)"/>
+    <wire from="(620,350)" to="(630,350)"/>
+    <wire from="(620,70)" to="(620,80)"/>
+    <wire from="(620,70)" to="(630,70)"/>
+    <wire from="(630,280)" to="(640,280)"/>
+    <wire from="(630,80)" to="(640,80)"/>
+    <wire from="(640,280)" to="(640,290)"/>
+    <wire from="(640,290)" to="(650,290)"/>
+    <wire from="(640,80)" to="(640,90)"/>
+    <wire from="(640,90)" to="(650,90)"/>
+    <wire from="(70,2000)" to="(110,2000)"/>
+    <wire from="(70,2040)" to="(110,2040)"/>
+    <wire from="(70,2080)" to="(110,2080)"/>
+    <wire from="(70,2120)" to="(110,2120)"/>
+    <wire from="(70,2160)" to="(110,2160)"/>
+    <wire from="(70,2200)" to="(110,2200)"/>
+    <wire from="(70,2240)" to="(110,2240)"/>
+    <wire from="(70,2280)" to="(110,2280)"/>
+    <wire from="(780,170)" to="(790,170)"/>
+    <wire from="(780,250)" to="(790,250)"/>
+    <wire from="(790,170)" to="(790,180)"/>
+    <wire from="(790,240)" to="(790,250)"/>
+    <wire from="(80,1560)" to="(110,1560)"/>
+    <wire from="(80,1680)" to="(110,1680)"/>
+    <wire from="(80,1720)" to="(110,1720)"/>
+    <wire from="(80,1760)" to="(110,1760)"/>
+    <wire from="(80,1800)" to="(110,1800)"/>
+    <wire from="(80,1840)" to="(110,1840)"/>
+    <wire from="(80,1880)" to="(110,1880)"/>
+    <wire from="(80,1920)" to="(110,1920)"/>
+    <wire from="(80,1960)" to="(110,1960)"/>
+    <wire from="(800,140)" to="(800,180)"/>
+    <wire from="(800,240)" to="(800,280)"/>
+    <wire from="(810,170)" to="(810,180)"/>
+    <wire from="(810,170)" to="(820,170)"/>
+    <wire from="(810,240)" to="(810,250)"/>
+    <wire from="(810,250)" to="(820,250)"/>
+    <wire from="(820,180)" to="(830,180)"/>
+    <wire from="(830,180)" to="(830,190)"/>
+    <wire from="(830,190)" to="(840,190)"/>
+    <wire from="(900,170)" to="(910,170)"/>
+    <wire from="(900,250)" to="(910,250)"/>
+    <wire from="(910,170)" to="(910,180)"/>
+    <wire from="(910,240)" to="(910,250)"/>
+    <wire from="(920,140)" to="(920,180)"/>
+    <wire from="(920,240)" to="(920,280)"/>
+    <wire from="(930,170)" to="(930,180)"/>
+    <wire from="(930,170)" to="(940,170)"/>
+    <wire from="(930,240)" to="(930,250)"/>
+    <wire from="(930,250)" to="(940,250)"/>
+    <wire from="(940,180)" to="(950,180)"/>
+    <wire from="(950,180)" to="(950,190)"/>
+    <wire from="(950,190)" to="(960,190)"/>
+  </circuit>
+  <vhdl appearance="logisim_evolution" name="contador_plus">LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY contador_plus IS
+  PORT (
+    clk   : in  std_logic;
+    rst   : in  std_logic; 
+    prt   : in  std_logic; 
+    dir   : in  std_logic;                      
+    mux0  : in  std_logic;
+    mux1  : in  std_logic;
+
+    -- N
+    N0, N1, N2, N3, N4, N5, N6, N7         : in std_logic;
+    N8, N9, N10, N11, N12, N13, N14, N15   : in std_logic;
+
+    -- M
+    M0, M1, M2, M3, M4, M5, M6, M7         : in std_logic;
+    M8, M9, M10, M11, M12, M13, M14, M15   : in std_logic;
+
+    -- Display 
+    dez_A, dez_B, dez_C, dez_D, dez_E, dez_F, dez_G       : out std_logic;
+    uni_A, uni_B, uni_C, uni_D, uni_E, uni_F, uni_G       : out std_logic;
+
+    -- Display de N 
+    Ndez_A, Ndez_B, Ndez_C, Ndez_D, Ndez_E, Ndez_F, Ndez_G : out std_logic;
+    Nuni_A, Nuni_B, Nuni_C, Nuni_D, Nuni_E, Nuni_F, Nuni_G : out std_logic;
+
+    -- Display de M 
+    Mdez_A, Mdez_B, Mdez_C, Mdez_D, Mdez_E, Mdez_F, Mdez_G : out std_logic;
+    Muni_A, Muni_B, Muni_C, Muni_D, Muni_E, Muni_F, Muni_G : out std_logic
+  );
+END contador_plus;
+
+ARCHITECTURE TypeArchitecture OF contador_plus IS
+    signal mux             : std_logic_vector(1 downto 0);
+    signal binario_N       : std_logic_vector(15 downto 0);
+    signal binario_M       : std_logic_vector(15 downto 0);
+    signal display_dezena  : std_logic_vector(6 downto 0);
+    signal display_unidade : std_logic_vector(6 downto 0);
+    signal display_NUni    : std_logic_vector(6 downto 0);
+    signal display_MUni    : std_logic_vector(6 downto 0);
+    signal display_Ndez    : std_logic_vector(6 downto 0);
+    signal display_Mdez    : std_logic_vector(6 downto 0);
+
+    signal q_aux  : std_logic_vector(3 downto 0);
+    signal qn_aux : std_logic_vector(3 downto 0);
+    signal entrada_N : std_logic_vector(3 downto 0);
+    signal entrada_M : std_logic_vector(3 downto 0);
+
+    signal tem_N, tem_M : std_logic;
+    signal modo_N0, modo_MN : std_logic;
+    signal entradas_validas : std_logic;
+
+    signal mux_N : std_logic_vector(3 downto 0);
+    signal mux_M : std_logic_vector(3 downto 0);
+
+    signal eq_MN3, eq_MN2, eq_MN1 : std_logic;
+    signal gt_MN3, gt_MN2, gt_MN1, gt_MN0 : std_logic;
+    signal M_maior_N : std_logic;
+    signal lim_inf : std_logic_vector(3 downto 0);
+    signal lim_sup : std_logic_vector(3 downto 0);
+    signal direcao_efetiva : std_logic;
+
+    -- atraso
+    signal clk_d   : std_logic_vector(20 downto 0);
+    signal estavel : std_logic;
+
+    signal igual_N3, igual_N2, igual_N1 : std_logic;
+    signal maior_N3, maior_N2, maior_N1, maior_N0 : std_logic;
+    signal passou_do_teto_N : std_logic;
+
+    signal igual_M3, igual_M2, igual_M1 : std_logic;
+    signal menor_M3, menor_M2, menor_M1, menor_M0 : std_logic;
+    signal caiu_abaixo_de_M : std_logic;
+
+    -- atraso
+    signal bits_M_raw : std_logic;
+    signal bm_d       : std_logic_vector(8 downto 0);
+    signal bits_M, bits_N : std_logic;
+
+    signal carga_raw   : std_logic;
+    signal cg_d        : std_logic_vector(6 downto 0);
+    signal carga_ativa : std_logic;
+    signal t_ff        : std_logic;
+
+    signal prt_v    : std_logic_vector(3 downto 0);
+    signal clr_v    : std_logic_vector(3 downto 0);
+    signal prt_n_ff : std_logic_vector(3 downto 0);
+    signal clr_n_ff : std_logic_vector(3 downto 0);
+    signal clk_ff   : std_logic_vector(3 downto 0);
+
+    signal s_c : std_logic_vector(4 downto 1);   -- T = lim_inf + lim_sup
+    signal t_s : std_logic_vector(3 downto 0);   -- T = lim_inf + lim_sup
+    signal d_c : std_logic_vector(4 downto 1);   -- carry
+    signal d_s : std_logic_vector(3 downto 0);   -- T - q
+    signal v   : std_logic_vector(3 downto 0);
+
+    -- saidas
+    signal B3, B2, B1, B0 : std_logic;
+    signal dd_add3        : std_logic;
+    signal dd_c1, dd_c2   : std_logic;
+    signal dd_s0, dd_s1, dd_s2, dd_s3 : std_logic;
+    signal dez            : std_logic;
+    signal U3, U2, U1, U0 : std_logic;
+
+    -- entradas
+    signal Nb3, Nb2, Nb1, Nb0 : std_logic;
+    signal ddN_add3           : std_logic;
+    signal ddN_c1, ddN_c2     : std_logic;
+    signal ddN_s0, ddN_s1, ddN_s2, ddN_s3 : std_logic;
+    signal Ndez : std_logic;
+
+    signal Mb3, Mb2, Mb1, Mb0 : std_logic;
+    signal ddM_add3           : std_logic;
+    signal ddM_c1, ddM_c2     : std_logic;
+    signal ddM_s0, ddM_s1, ddM_s2, ddM_s3 : std_logic;
+    signal Mdez : std_logic;
+    
+    COMPONENT ff_t
+        PORT (
+            clk   : in  std_logic;
+            t     : in  std_logic;
+            prt_n : in  std_logic;
+            clr_n : in  std_logic;
+            q     : out std_logic;
+            qn    : out std_logic
+        );
+    END COMPONENT;
+    
+BEGIN
+---
+    mux(0) &lt;= mux0;
+    mux(1) &lt;= mux1;
+
+    binario_N &lt;= N15 &amp; N14 &amp; N13 &amp; N12 &amp; N11 &amp; N10 &amp; N9 &amp; N8 &amp;
+                 N7  &amp; N6  &amp; N5  &amp; N4  &amp; N3  &amp; N2  &amp; N1 &amp; N0;
+
+    binario_M &lt;= M15 &amp; M14 &amp; M13 &amp; M12 &amp; M11 &amp; M10 &amp; M9 &amp; M8 &amp;
+                 M7  &amp; M6  &amp; M5  &amp; M4  &amp; M3  &amp; M2  &amp; M1 &amp; M0;
+
+--- N
+    entrada_N(0) &lt;= binario_N(1) or binario_N(3) or binario_N(5) or binario_N(7) or binario_N(9) or binario_N(11) or binario_N(13) or binario_N(15);
+    entrada_N(1) &lt;= binario_N(2) or binario_N(3) or binario_N(6) or binario_N(7) or binario_N(10) or binario_N(11) or binario_N(14) or binario_N(15);
+    entrada_N(2) &lt;= binario_N(4) or binario_N(5) or binario_N(6) or binario_N(7) or binario_N(12) or binario_N(13) or binario_N(14) or binario_N(15);
+    entrada_N(3) &lt;= binario_N(8) or binario_N(9) or binario_N(10) or binario_N(11) or binario_N(12) or binario_N(13) or binario_N(14) or binario_N(15);
+
+--- M
+    entrada_M(0) &lt;= binario_M(1) or binario_M(3) or binario_M(5) or binario_M(7) or binario_M(9) or binario_M(11) or binario_M(13) or binario_M(15);
+    entrada_M(1) &lt;= binario_M(2) or binario_M(3) or binario_M(6) or binario_M(7) or binario_M(10) or binario_M(11) or binario_M(14) or binario_M(15);
+    entrada_M(2) &lt;= binario_M(4) or binario_M(5) or binario_M(6) or binario_M(7) or binario_M(12) or binario_M(13) or binario_M(14) or binario_M(15);
+    entrada_M(3) &lt;= binario_M(8) or binario_M(9) or binario_M(10) or binario_M(11) or binario_M(12) or binario_M(13) or binario_M(14) or binario_M(15);
+
+    tem_N   &lt;= binario_N(0) or entrada_N(3) or entrada_N(2) or entrada_N(1) or entrada_N(0);
+    tem_M   &lt;= binario_M(0) or entrada_M(3) or entrada_M(2) or entrada_M(1) or entrada_M(0);
+    modo_N0 &lt;= mux(1) and not mux(0);
+    modo_MN &lt;= mux(1) and mux(0);
+
+    entradas_validas &lt;= (not mux(1)) or (modo_N0 and tem_N) or (modo_MN and tem_N and tem_M);
+
+--- Mux
+    mux_N(3) &lt;= (not mux(1)) or (mux(1) and entrada_N(3));
+    mux_N(2) &lt;= (not mux(1) and not mux(0)) or (mux(1) and entrada_N(2));
+    mux_N(1) &lt;= (not mux(1) and not mux(0)) or (mux(1) and entrada_N(1));
+    mux_N(0) &lt;= (not mux(1)) or (mux(1) and entrada_N(0));
+
+    mux_M(3) &lt;= mux(1) and mux(0) and entrada_M(3);
+    mux_M(2) &lt;= mux(1) and mux(0) and entrada_M(2);
+    mux_M(1) &lt;= mux(1) and mux(0) and entrada_M(1);
+    mux_M(0) &lt;= mux(1) and mux(0) and entrada_M(0);
+
+--- Comparador mux_M &gt; mux_N para definir lim_inf e lim_sup
+    eq_MN3 &lt;= not (mux_M(3) xor mux_N(3));
+    eq_MN2 &lt;= not (mux_M(2) xor mux_N(2));
+    eq_MN1 &lt;= not (mux_M(1) xor mux_N(1));
+
+    gt_MN3 &lt;= mux_M(3) and not mux_N(3);
+    gt_MN2 &lt;= eq_MN3 and (mux_M(2) and not mux_N(2));
+    gt_MN1 &lt;= eq_MN3 and eq_MN2 and (mux_M(1) and not mux_N(1));
+    gt_MN0 &lt;= eq_MN3 and eq_MN2 and eq_MN1 and (mux_M(0) and not mux_N(0));
+
+    M_maior_N &lt;= gt_MN3 or gt_MN2 or gt_MN1 or gt_MN0;
+
+    lim_inf(0) &lt;= (not M_maior_N and mux_M(0)) or (M_maior_N and mux_N(0));
+    lim_inf(1) &lt;= (not M_maior_N and mux_M(1)) or (M_maior_N and mux_N(1));
+    lim_inf(2) &lt;= (not M_maior_N and mux_M(2)) or (M_maior_N and mux_N(2));
+    lim_inf(3) &lt;= (not M_maior_N and mux_M(3)) or (M_maior_N and mux_N(3));
+
+    lim_sup(0) &lt;= (not M_maior_N and mux_N(0)) or (M_maior_N and mux_M(0));
+    lim_sup(1) &lt;= (not M_maior_N and mux_N(1)) or (M_maior_N and mux_M(1));
+    lim_sup(2) &lt;= (not M_maior_N and mux_N(2)) or (M_maior_N and mux_M(2));
+    lim_sup(3) &lt;= (not M_maior_N and mux_N(3)) or (M_maior_N and mux_M(3));
+
+    direcao_efetiva &lt;= dir xor (modo_MN and M_maior_N);
+
+--- atraso
+    clk_d(0)  &lt;= clk;
+    clk_d(1)  &lt;= not clk_d(0);
+    clk_d(2)  &lt;= not clk_d(1);
+    clk_d(3)  &lt;= not clk_d(2);
+    clk_d(4)  &lt;= not clk_d(3);
+    clk_d(5)  &lt;= not clk_d(4);
+    clk_d(6)  &lt;= not clk_d(5);
+    clk_d(7)  &lt;= not clk_d(6);
+    clk_d(8)  &lt;= not clk_d(7);
+    clk_d(9)  &lt;= not clk_d(8);
+    clk_d(10) &lt;= not clk_d(9);
+    clk_d(11) &lt;= not clk_d(10);
+    clk_d(12) &lt;= not clk_d(11);
+    clk_d(13) &lt;= not clk_d(12);
+    clk_d(14) &lt;= not clk_d(13);
+    clk_d(15) &lt;= not clk_d(14);
+    clk_d(16) &lt;= not clk_d(15);
+    clk_d(17) &lt;= not clk_d(16);
+    clk_d(18) &lt;= not clk_d(17);
+    clk_d(19) &lt;= not clk_d(18);
+    clk_d(20) &lt;= not clk_d(19);
+
+    estavel &lt;= (clk and clk_d(20)) or (not clk and not clk_d(20));
+
+--- q_aux &gt; lim_sup
+    igual_N3 &lt;= not (q_aux(3) xor lim_sup(3));
+    igual_N2 &lt;= not (q_aux(2) xor lim_sup(2));
+    igual_N1 &lt;= not (q_aux(1) xor lim_sup(1));
+
+    maior_N3 &lt;= q_aux(3) and not lim_sup(3);
+    maior_N2 &lt;= igual_N3 and (q_aux(2) and not lim_sup(2));
+    maior_N1 &lt;= igual_N3 and igual_N2 and (q_aux(1) and not lim_sup(1));
+    maior_N0 &lt;= igual_N3 and igual_N2 and igual_N1 and (q_aux(0) and not lim_sup(0));
+
+    passou_do_teto_N &lt;= estavel and entradas_validas and (maior_N3 or maior_N2 or maior_N1 or maior_N0);
+
+--- q_aux &lt; lim_inf
+    igual_M3 &lt;= not (q_aux(3) xor lim_inf(3));
+    igual_M2 &lt;= not (q_aux(2) xor lim_inf(2));
+    igual_M1 &lt;= not (q_aux(1) xor lim_inf(1));
+
+    menor_M3 &lt;= not q_aux(3) and lim_inf(3);
+    menor_M2 &lt;= igual_M3 and (not q_aux(2) and lim_inf(2));
+    menor_M1 &lt;= igual_M3 and igual_M2 and (not q_aux(1) and lim_inf(1));
+    menor_M0 &lt;= igual_M3 and igual_M2 and igual_M1 and (not q_aux(0) and lim_inf(0));
+    
+    caiu_abaixo_de_M &lt;= estavel and modo_MN and entradas_validas and (menor_M3 or menor_M2 or menor_M1 or menor_M0);
+
+--- atraso
+    bits_M_raw &lt;= rst or passou_do_teto_N or caiu_abaixo_de_M;
+    bm_d(0) &lt;= bits_M_raw;
+    bm_d(1) &lt;= not bm_d(0);
+    bm_d(2) &lt;= not bm_d(1);
+    bm_d(3) &lt;= not bm_d(2);
+    bm_d(4) &lt;= not bm_d(3);
+    bm_d(5) &lt;= not bm_d(4);
+    bm_d(6) &lt;= not bm_d(5);
+    bm_d(7) &lt;= not bm_d(6);
+    bm_d(8) &lt;= not bm_d(7);
+
+    bits_M &lt;= bm_d(0) or bm_d(2) or bm_d(4) or bm_d(6) or bm_d(8);
+    bits_N &lt;= prt and not bits_M;
+
+--- atraso
+    carga_raw &lt;= bits_M or bits_N;
+    cg_d(0) &lt;= carga_raw;
+    cg_d(1) &lt;= not cg_d(0);
+    cg_d(2) &lt;= not cg_d(1);
+    cg_d(3) &lt;= not cg_d(2);
+    cg_d(4) &lt;= not cg_d(3);
+    cg_d(5) &lt;= not cg_d(4);
+    cg_d(6) &lt;= not cg_d(5);
+
+    t_ff        &lt;= not (cg_d(0) or cg_d(2) or cg_d(4) or cg_d(6));
+    carga_ativa &lt;= cg_d(2);
+
+--- Preset e Clear 
+    prt_v(0) &lt;= carga_ativa and ((bits_M and lim_inf(0)) or (bits_N and lim_sup(0)));
+    clr_v(0) &lt;= carga_ativa and ((bits_M and not lim_inf(0)) or (bits_N and not lim_sup(0)));
+
+    prt_v(1) &lt;= carga_ativa and ((bits_M and lim_inf(1)) or (bits_N and lim_sup(1)));
+    clr_v(1) &lt;= carga_ativa and ((bits_M and not lim_inf(1)) or (bits_N and not lim_sup(1)));
+
+    prt_v(2) &lt;= carga_ativa and ((bits_M and lim_inf(2)) or (bits_N and lim_sup(2)));
+    clr_v(2) &lt;= carga_ativa and ((bits_M and not lim_inf(2)) or (bits_N and not lim_sup(2)));
+
+    prt_v(3) &lt;= carga_ativa and ((bits_M and lim_inf(3)) or (bits_N and lim_sup(3)));
+    clr_v(3) &lt;= carga_ativa and ((bits_M and not lim_inf(3)) or (bits_N and not lim_sup(3)));
+
+    prt_n_ff(0) &lt;= (not prt_v(0)) or clr_v(0);
+    clr_n_ff(0) &lt;= (not clr_v(0)) or prt_v(0);
+    prt_n_ff(1) &lt;= (not prt_v(1)) or clr_v(1);
+    clr_n_ff(1) &lt;= (not clr_v(1)) or prt_v(1);
+    prt_n_ff(2) &lt;= (not prt_v(2)) or clr_v(2);
+    clr_n_ff(2) &lt;= (not clr_v(2)) or prt_v(2);
+    prt_n_ff(3) &lt;= (not prt_v(3)) or clr_v(3);
+    clr_n_ff(3) &lt;= (not clr_v(3)) or prt_v(3);
+
+--- Contador 
+    clk_ff(0) &lt;= clk;
+    clk_ff(1) &lt;= q_aux(0);
+    clk_ff(2) &lt;= q_aux(1);
+    clk_ff(3) &lt;= q_aux(2);
+
+    FF0: ff_t PORT MAP (clk =&gt; clk_ff(0), t =&gt; t_ff, prt_n =&gt; prt_n_ff(0), clr_n =&gt; clr_n_ff(0), q =&gt; q_aux(0), qn =&gt; qn_aux(0));
+    FF1: ff_t PORT MAP (clk =&gt; clk_ff(1), t =&gt; t_ff, prt_n =&gt; prt_n_ff(1), clr_n =&gt; clr_n_ff(1), q =&gt; q_aux(1), qn =&gt; qn_aux(1));
+    FF2: ff_t PORT MAP (clk =&gt; clk_ff(2), t =&gt; t_ff, prt_n =&gt; prt_n_ff(2), clr_n =&gt; clr_n_ff(2), q =&gt; q_aux(2), qn =&gt; qn_aux(2));
+    FF3: ff_t PORT MAP (clk =&gt; clk_ff(3), t =&gt; t_ff, prt_n =&gt; prt_n_ff(3), clr_n =&gt; clr_n_ff(3), q =&gt; q_aux(3), qn =&gt; qn_aux(3));
+
+--- Somador T = lim_inf + lim_sup 
+    t_s(0) &lt;= lim_inf(0) xor lim_sup(0);
+    s_c(1) &lt;= lim_inf(0) and lim_sup(0);
+
+    t_s(1) &lt;= lim_inf(1) xor lim_sup(1) xor s_c(1);
+    s_c(2) &lt;= (lim_inf(1) and lim_sup(1)) or (s_c(1) and (lim_inf(1) xor lim_sup(1)));
+
+    t_s(2) &lt;= lim_inf(2) xor lim_sup(2) xor s_c(2);
+    s_c(3) &lt;= (lim_inf(2) and lim_sup(2)) or (s_c(2) and (lim_inf(2) xor lim_sup(2)));
+
+    t_s(3) &lt;= lim_inf(3) xor lim_sup(3) xor s_c(3);
+    s_c(4) &lt;= (lim_inf(3) and lim_sup(3)) or (s_c(3) and (lim_inf(3) xor lim_sup(3)));
+
+--- Subtrator D = T - q = T + not q + 1
+    d_s(0) &lt;= not (t_s(0) xor qn_aux(0));
+    d_c(1) &lt;= t_s(0) or qn_aux(0);
+
+    d_s(1) &lt;= t_s(1) xor qn_aux(1) xor d_c(1);
+    d_c(2) &lt;= (t_s(1) and qn_aux(1)) or (d_c(1) and (t_s(1) xor qn_aux(1)));
+
+    d_s(2) &lt;= t_s(2) xor qn_aux(2) xor d_c(2);
+    d_c(3) &lt;= (t_s(2) and qn_aux(2)) or (d_c(2) and (t_s(2) xor qn_aux(2)));
+
+    d_s(3) &lt;= t_s(3) xor qn_aux(3) xor d_c(3);
+    d_c(4) &lt;= (t_s(3) and qn_aux(3)) or (d_c(3) and (t_s(3) xor qn_aux(3)));
+
+--- direcao 
+    v(0) &lt;= (not direcao_efetiva and q_aux(0)) or (direcao_efetiva and d_s(0));
+    v(1) &lt;= (not direcao_efetiva and q_aux(1)) or (direcao_efetiva and d_s(1));
+    v(2) &lt;= (not direcao_efetiva and q_aux(2)) or (direcao_efetiva and d_s(2));
+    v(3) &lt;= (not direcao_efetiva and q_aux(3)) or (direcao_efetiva and d_s(3));
+
+--- 
+    B3 &lt;= v(3);
+    B2 &lt;= v(2);
+    B1 &lt;= v(1);
+    B0 &lt;= v(0);
+
+    -- saidas
+    dd_add3 &lt;= B3 and (B2 or B1);
+    dd_s0   &lt;= B1 xor dd_add3;
+    dd_c1   &lt;= B1 and dd_add3;
+    dd_s1   &lt;= B2 xor dd_add3 xor dd_c1;
+    dd_c2   &lt;= (B2 and dd_add3) or (dd_c1 and (B2 xor dd_add3));
+    dd_s2   &lt;= B3 xor dd_c2;
+    dd_s3   &lt;= B3 and dd_c2;
+
+    dez &lt;= dd_s3;
+
+    -- saidas
+    U3 &lt;= dd_s2;
+    U2 &lt;= dd_s1;
+    U1 &lt;= dd_s0;
+    U0 &lt;= B0;
+    
+   ---entradas
+    
+   -----M
+    ddM_add3 &lt;= entrada_M(3) and (entrada_M(2) or entrada_M(1));
+    ddM_s0   &lt;= entrada_M(1) xor ddM_add3;
+    ddM_c1   &lt;= entrada_M(1) and ddM_add3;
+    ddM_s1   &lt;= entrada_M(2) xor ddM_add3 xor ddM_c1;
+    ddM_c2   &lt;= (entrada_M(2) and ddM_add3) or (ddM_c1 and (entrada_M(2) xor ddM_add3));
+    ddM_s2   &lt;= entrada_M(3) xor ddM_c2;
+    ddM_s3   &lt;= entrada_M(3) and ddM_c2;
+
+    Mdez &lt;= ddM_s3;
+   
+    Mb3 &lt;= ddM_s2;
+    Mb2 &lt;= ddM_s1;
+    Mb1 &lt;= ddM_s0;
+    Mb0 &lt;= entrada_M(0);
+  ------dezena
+    display_Mdez(6) &lt;= '0'; 
+    display_Mdez(5) &lt;= Mdez xor '1';
+    display_Mdez(4) &lt;= Mdez xor '1'; 
+    display_Mdez(3) &lt;= Mdez xor '1'; 
+    display_Mdez(2) &lt;= '1'; 
+    display_Mdez(1) &lt;= '1'; 
+    display_Mdez(0) &lt;= Mdez xor '1'; 
+--------uni
+    -- A
+    display_MUni(0) &lt;= not (
+        (not Mb3 and not Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and Mb2 and not Mb1 and not Mb0) or
+        (Mb3 and not Mb2 and Mb1 and Mb0) or
+        (Mb3 and Mb2 and not Mb1 and Mb0)
+    );
+
+    -- B 
+    display_MUni(1) &lt;= not (
+        (not Mb3 and Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and Mb2 and Mb1 and not Mb0) or
+        (Mb3 and not Mb2 and Mb1 and Mb0) or
+        (Mb3 and Mb2 and not Mb1 and not Mb0) or
+        (Mb3 and Mb2 and Mb1 and not Mb0) or
+        (Mb3 and Mb2 and Mb1 and Mb0)
+    );
+
+    -- C 
+    display_MUni(2) &lt;= not (
+        (not Mb3 and not Mb2 and Mb1 and not Mb0) or
+        (Mb3 and Mb2 and not Mb1 and not Mb0) or
+        (Mb3 and Mb2 and Mb1 and not Mb0) or
+        (Mb3 and Mb2 and Mb1 and Mb0)
+    );
+
+    -- D
+    display_MUni(3) &lt;= not (
+        (not Mb3 and not Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and Mb2 and not Mb1 and not Mb0) or
+        (not Mb3 and Mb2 and Mb1 and Mb0) or
+        (Mb3 and not Mb2 and Mb1 and not Mb0) or
+        (Mb3 and Mb2 and Mb1 and Mb0)
+    );
+
+    -- E
+    display_MUni(4) &lt;= not (
+        (not Mb3 and not Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and not Mb2 and Mb1 and Mb0) or
+        (not Mb3 and Mb2 and not Mb1 and not Mb0) or
+        (not Mb3 and Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and Mb2 and Mb1 and Mb0) or
+        (Mb3 and not Mb2 and not Mb1 and Mb0)
+    );
+    
+    -- F
+    display_MUni(5) &lt;= not (
+        (not Mb3 and not Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and not Mb2 and Mb1 and not Mb0) or
+        (not Mb3 and not Mb2 and Mb1 and Mb0) or
+        (not Mb3 and Mb2 and Mb1 and Mb0) or
+        (Mb3 and Mb2 and not Mb1 and Mb0)
+    );
+
+    -- G 
+    display_MUni(6) &lt;= not (
+        (not Mb3 and not Mb2 and not Mb1 and not Mb0) or
+        (not Mb3 and not Mb2 and not Mb1 and Mb0) or
+        (not Mb3 and Mb2 and Mb1 and Mb0) or
+        (Mb3 and Mb2 and not Mb1 and not Mb0)
+    );
+----------------
+
+   -----N
+    ddN_add3 &lt;= entrada_N(3) and (entrada_N(2) or entrada_N(1));
+    ddN_s0   &lt;= entrada_N(1) xor ddN_add3;
+    ddN_c1   &lt;= entrada_N(1) and ddN_add3;
+    ddN_s1   &lt;= entrada_N(2) xor ddN_add3 xor ddN_c1;
+    ddN_c2   &lt;= (entrada_N(2) and ddN_add3) or (ddN_c1 and (entrada_N(2) xor ddN_add3));
+    ddN_s2   &lt;= entrada_N(3) xor ddN_c2;
+    ddN_s3   &lt;= entrada_N(3) and ddN_c2;
+
+    Ndez &lt;= ddN_s3;
+   
+    Nb3 &lt;= ddN_s2;
+    Nb2 &lt;= ddN_s1;
+    Nb1 &lt;= ddN_s0;
+    Nb0 &lt;= entrada_N(0);
+  ------dezena
+    display_Ndez(6) &lt;= '0'; 
+    display_Ndez(5) &lt;= Ndez xor '1';
+    display_Ndez(4) &lt;= Ndez xor '1'; 
+    display_Ndez(3) &lt;= Ndez xor '1'; 
+    display_Ndez(2) &lt;= '1'; 
+    display_Ndez(1) &lt;= '1'; 
+    display_Ndez(0) &lt;= Ndez xor '1'; 
+--------uni
+    -- A
+    display_NUni(0) &lt;= not (
+        (not Nb3 and not Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and Nb2 and not Nb1 and not Nb0) or
+        (Nb3 and not Nb2 and Nb1 and Nb0) or
+        (Nb3 and Nb2 and not Nb1 and Nb0)
+    );
+
+    -- B 
+    display_NUni(1) &lt;= not (
+        (not Nb3 and Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and Nb2 and Nb1 and not Nb0) or
+        (Nb3 and not Nb2 and Nb1 and Nb0) or
+        (Nb3 and Nb2 and not Nb1 and not Nb0) or
+        (Nb3 and Nb2 and Nb1 and not Nb0) or
+        (Nb3 and Nb2 and Nb1 and Nb0)
+    );
+
+    -- C 
+    display_NUni(2) &lt;= not (
+        (not Nb3 and not Nb2 and Nb1 and not Nb0) or
+        (Nb3 and Nb2 and not Nb1 and not Nb0) or
+        (Nb3 and Nb2 and Nb1 and not Nb0) or
+        (Nb3 and Nb2 and Nb1 and Nb0)
+    );
+
+    -- D
+    display_NUni(3) &lt;= not (
+        (not Nb3 and not Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and Nb2 and not Nb1 and not Nb0) or
+        (not Nb3 and Nb2 and Nb1 and Nb0) or
+        (Nb3 and not Nb2 and Nb1 and not Nb0) or
+        (Nb3 and Nb2 and Nb1 and Nb0)
+    );
+
+    -- E
+    display_NUni(4) &lt;= not (
+        (not Nb3 and not Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and not Nb2 and Nb1 and Nb0) or
+        (not Nb3 and Nb2 and not Nb1 and not Nb0) or
+        (not Nb3 and Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and Nb2 and Nb1 and Nb0) or
+        (Nb3 and not Nb2 and not Nb1 and Nb0)
+    );
+    
+    -- F
+    display_NUni(5) &lt;= not (
+        (not Nb3 and not Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and not Nb2 and Nb1 and not Nb0) or
+        (not Nb3 and not Nb2 and Nb1 and Nb0) or
+        (not Nb3 and Nb2 and Nb1 and Nb0) or
+        (Nb3 and Nb2 and not Nb1 and Nb0)
+    );
+
+    -- G 
+    display_NUni(6) &lt;= not (
+        (not Nb3 and not Nb2 and not Nb1 and not Nb0) or
+        (not Nb3 and not Nb2 and not Nb1 and Nb0) or
+        (not Nb3 and Nb2 and Nb1 and Nb0) or
+        (Nb3 and Nb2 and not Nb1 and not Nb0)
+    );
+----------------
+   
+
+--- Display
+    display_dezena(6) &lt;= '0'; 
+    display_dezena(5) &lt;= dez xor '1';
+    display_dezena(4) &lt;= dez xor '1'; 
+    display_dezena(3) &lt;= dez xor '1'; 
+    display_dezena(2) &lt;= '1'; 
+    display_dezena(1) &lt;= '1'; 
+    display_dezena(0) &lt;= dez xor '1'; 
+
+--- Display
+    -- A
+    display_unidade(0) &lt;= not (
+        (not U3 and not U2 and not U1 and U0) or
+        (not U3 and U2 and not U1 and not U0) or
+        (U3 and not U2 and U1 and U0) or
+        (U3 and U2 and not U1 and U0)
+    );
+
+    -- B 
+    display_unidade(1) &lt;= not (
+        (not U3 and U2 and not U1 and U0) or
+        (not U3 and U2 and U1 and not U0) or
+        (U3 and not U2 and U1 and U0) or
+        (U3 and U2 and not U1 and not U0) or
+        (U3 and U2 and U1 and not U0) or
+        (U3 and U2 and U1 and U0)
+    );
+
+    -- C 
+    display_unidade(2) &lt;= not (
+        (not U3 and not U2 and U1 and not U0) or
+        (U3 and U2 and not U1 and not U0) or
+        (U3 and U2 and U1 and not U0) or
+        (U3 and U2 and U1 and U0)
+    );
+
+    -- D
+    display_unidade(3) &lt;= not (
+        (not U3 and not U2 and not U1 and U0) or
+        (not U3 and U2 and not U1 and not U0) or
+        (not U3 and U2 and U1 and U0) or
+        (U3 and not U2 and U1 and not U0) or
+        (U3 and U2 and U1 and U0)
+    );
+
+    -- E
+    display_unidade(4) &lt;= not (
+        (not U3 and not U2 and not U1 and U0) or
+        (not U3 and not U2 and U1 and U0) or
+        (not U3 and U2 and not U1 and not U0) or
+        (not U3 and U2 and not U1 and U0) or
+        (not U3 and U2 and U1 and U0) or
+        (U3 and not U2 and not U1 and U0)
+    );
+    
+    -- F
+    display_unidade(5) &lt;= not (
+        (not U3 and not U2 and not U1 and U0) or
+        (not U3 and not U2 and U1 and not U0) or
+        (not U3 and not U2 and U1 and U0) or
+        (not U3 and U2 and U1 and U0) or
+        (U3 and U2 and not U1 and U0)
+    );
+
+    -- G 
+    display_unidade(6) &lt;= not (
+        (not U3 and not U2 and not U1 and not U0) or
+        (not U3 and not U2 and not U1 and U0) or
+        (not U3 and U2 and U1 and U0) or
+        (U3 and U2 and not U1 and not U0)
+    );
+
+---
+    dez_A &lt;= display_dezena(0);
+    dez_B &lt;= display_dezena(1);
+    dez_C &lt;= display_dezena(2);
+    dez_D &lt;= display_dezena(3);
+    dez_E &lt;= display_dezena(4);
+    dez_F &lt;= display_dezena(5);
+    dez_G &lt;= display_dezena(6);
+
+    uni_A &lt;= display_unidade(0);
+    uni_B &lt;= display_unidade(1);
+    uni_C &lt;= display_unidade(2);
+    uni_D &lt;= display_unidade(3);
+    uni_E &lt;= display_unidade(4);
+    uni_F &lt;= display_unidade(5);
+    uni_G &lt;= display_unidade(6);
+
+    Ndez_A &lt;= display_Ndez(0);
+    Ndez_B &lt;= display_Ndez(1);
+    Ndez_C &lt;= display_Ndez(2);
+    Ndez_D &lt;= display_Ndez(3);
+    Ndez_E &lt;= display_Ndez(4);
+    Ndez_F &lt;= display_Ndez(5);
+    Ndez_G &lt;= display_Ndez(6);
+
+    Nuni_A &lt;= display_NUni(0);
+    Nuni_B &lt;= display_NUni(1);
+    Nuni_C &lt;= display_NUni(2);
+    Nuni_D &lt;= display_NUni(3);
+    Nuni_E &lt;= display_NUni(4);
+    Nuni_F &lt;= display_NUni(5);
+    Nuni_G &lt;= display_NUni(6);
+
+    Mdez_A &lt;= display_Mdez(0);
+    Mdez_B &lt;= display_Mdez(1);
+    Mdez_C &lt;= display_Mdez(2);
+    Mdez_D &lt;= display_Mdez(3);
+    Mdez_E &lt;= display_Mdez(4);
+    Mdez_F &lt;= display_Mdez(5);
+    Mdez_G &lt;= display_Mdez(6);
+
+    Muni_A &lt;= display_MUni(0);
+    Muni_B &lt;= display_MUni(1);
+    Muni_C &lt;= display_MUni(2);
+    Muni_D &lt;= display_MUni(3);
+    Muni_E &lt;= display_MUni(4);
+    Muni_F &lt;= display_MUni(5);
+    Muni_G &lt;= display_MUni(6);
+    
+END TypeArchitecture;
+
+-- Flip-Flop T 
+LIBRARY ieee;
+USE ieee.std_logic_1164.all;
+
+ENTITY ff_t IS
+  PORT (
+    clk   : in  std_logic;
+    prt_n : in  std_logic;   
+    clr_n : in  std_logic;   
+    t     : in  std_logic;   
+    q     : out std_logic;   
+    qn    : out std_logic
+  );
+END ff_t;
+
+ARCHITECTURE TypeArchitecture OF ff_t IS
+    signal clk_not  : std_logic;
+    signal mt_nand1 : std_logic;
+    signal mt_nand2 : std_logic;
+    signal mt_q     : std_logic := '0';
+    signal mt_qn    : std_logic := '1';
+    signal st_nand1 : std_logic;
+    signal st_nand2 : std_logic;
+    signal st_q     : std_logic := '0';
+    signal st_qn    : std_logic := '1';
+BEGIN
+    clk_not &lt;= not clk;
+
+    mt_nand1 &lt;= not (t and st_qn and clk and clr_n);
+    mt_nand2 &lt;= not (t and st_q  and clk and prt_n);
+    mt_q     &lt;= not (mt_nand1 and mt_qn and prt_n);
+    mt_qn    &lt;= not (mt_nand2 and mt_q  and clr_n);
+
+    st_nand1 &lt;= not (mt_q  and clk_not and clr_n);
+    st_nand2 &lt;= not (mt_qn and clk_not and prt_n);
+    st_q     &lt;= not (st_nand1 and st_qn and prt_n);
+    st_qn    &lt;= not (st_nand2 and st_q  and clr_n);
+
+    q  &lt;= st_q;
+    qn &lt;= st_qn;
+END TypeArchitecture;</vhdl>
+</project>

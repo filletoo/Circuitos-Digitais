@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings>
+    <tool map="Button2" name="Poke Tool"/>
+    <tool map="Button3" name="Menu Tool"/>
+    <tool map="Ctrl Button1" name="Menu Tool"/>
+  </mappings>
+  <toolbar>
+    <tool name="Poke Tool"/>
+    <tool name="Edit Tool"/>
+    <tool name="Wiring Tool"/>
+    <tool name="Text Tool"/>
+    <tool name="Image"/>
+    <sep/>
+    <tool name="Pin"/>
+    <tool name="Pin">
+      <a name="facing" val="west"/>
+      <a name="type" val="output"/>
+    </tool>
+    <sep/>
+    <tool name="NOT Gate"/>
+    <tool name="AND Gate"/>
+    <tool name="OR Gate"/>
+    <tool name="XOR Gate"/>
+    <tool name="NAND Gate"/>
+    <tool name="NOR Gate"/>
+    <sep/>
+    <tool name="D Flip-Flop"/>
+    <tool name="Register"/>
+  </toolbar>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+  </circuit>
+  <vhdl appearance="logisim_evolution" name="Conversor_Universal_4bits">
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity Conversor_Universal_4bits is
+    port (
+        CLK       : in std_logic;
+        Clear_N   : in std_logic;
+        S1        : in std_logic;
+        S0        : in std_logic;
+        In_Esq    : in std_logic;
+        In_Dir    : in std_logic;
+
+        -- Entradas decimais individuais
+        H_A0      : in std_logic;
+        H_A1      : in std_logic;
+        H_A2      : in std_logic;
+        H_A3      : in std_logic;
+        H_A4      : in std_logic;
+        H_A5      : in std_logic;
+        H_A6      : in std_logic;
+        H_A7      : in std_logic;
+        H_A8      : in std_logic;
+        H_A9      : in std_logic;
+
+        -- Display das dezenas
+        DEZ_A     : out std_logic;
+        DEZ_B     : out std_logic;
+        DEZ_C     : out std_logic;
+        DEZ_D     : out std_logic;
+        DEZ_E     : out std_logic;
+        DEZ_F     : out std_logic;
+        DEZ_G     : out std_logic;
+
+        -- Display das unidades
+        UNI_A     : out std_logic;
+        UNI_B     : out std_logic;
+        UNI_C     : out std_logic;
+        UNI_D     : out std_logic;
+        UNI_E     : out std_logic;
+        UNI_F     : out std_logic;
+        UNI_G     : out std_logic
+    );
+end Conversor_Universal_4bits;
+
+
+architecture RTL of Conversor_Universal_4bits is
+
+    signal Q : std_logic_vector(3 downto 0)
+        := "0000";
+
+    signal Sel : std_logic_vector(1 downto 0);
+
+    signal Paralelo : std_logic_vector(3 downto 0);
+
+    -- 14 sinais internos dos dois displays
+    signal Display : std_logic_vector(13 downto 0);
+
+
+    -- ======================================
+    -- DECODIFICADOR DE 7 SEGMENTOS
+    -- Ordem: A B C D E F G
+    -- 1 = segmento aceso
+    -- ======================================
+
+    function digito7(
+        B : std_logic_vector(3 downto 0)
+    ) return std_logic_vector is
+    begin
+        case B is
+            when "0000" =&gt; return "1111110";
+            when "0001" =&gt; return "0110000";
+            when "0010" =&gt; return "1101101";
+            when "0011" =&gt; return "1111001";
+            when "0100" =&gt; return "0110011";
+            when "0101" =&gt; return "1011011";
+            when "0110" =&gt; return "1011111";
+            when "0111" =&gt; return "1110000";
+            when "1000" =&gt; return "1111111";
+            when "1001" =&gt; return "1111011";
+            when others =&gt; return "0000000";
+        end case;
+    end function;
+
+
+    -- ======================================
+    -- CONVERSAO PARA DOIS DIGITOS DECIMAIS
+    -- ======================================
+
+    function decimal7(
+        B : std_logic_vector(3 downto 0)
+    ) return std_logic_vector is
+
+        variable D : std_logic_vector(3 downto 0);
+        variable U : std_logic_vector(3 downto 0);
+
+    begin
+        D := "0000";
+
+        case B is
+            when "1010" =&gt;
+                D := "0001";
+                U := "0000"; -- 10
+
+            when "1011" =&gt;
+                D := "0001";
+                U := "0001"; -- 11
+
+            when "1100" =&gt;
+                D := "0001";
+                U := "0010"; -- 12
+
+            when "1101" =&gt;
+                D := "0001";
+                U := "0011"; -- 13
+
+            when "1110" =&gt;
+                D := "0001";
+                U := "0100"; -- 14
+
+            when "1111" =&gt;
+                D := "0001";
+                U := "0101"; -- 15
+
+            when others =&gt;
+                U := B;
+        end case;
+
+        return digito7(D) &amp; digito7(U);
+    end function;
+
+
+begin
+
+    -- ======================================
+    -- CONTROLE DAS OPERACOES
+    -- ======================================
+
+    Sel &lt;= S1 &amp; S0;
+
+
+    -- ======================================
+    -- CODIFICADOR DECIMAL PARA BINARIO
+    -- ======================================
+
+    Paralelo(0) &lt;= H_A1 or H_A3 or H_A5
+                   or H_A7 or H_A9;
+
+    Paralelo(1) &lt;= H_A2 or H_A3
+                   or H_A6 or H_A7;
+
+    Paralelo(2) &lt;= H_A4 or H_A5
+                   or H_A6 or H_A7;
+
+    Paralelo(3) &lt;= H_A8 or H_A9;
+
+
+    -- ======================================
+    -- REGISTRADOR UNIVERSAL DE 4 BITS
+    -- ======================================
+
+    process(CLK, Clear_N)
+    begin
+
+        -- Reset ativo em nivel alto
+        if Clear_N = '1' then
+            Q &lt;= "0000";
+
+        elsif rising_edge(CLK) then
+
+            case Sel is
+
+                -- Manter
+                when "00" =&gt;
+                    null;
+
+                -- Deslocar para esquerda
+                when "01" =&gt;
+                    Q &lt;= Q(2 downto 0) &amp; In_Esq;
+
+                -- Deslocar para direita
+                when "10" =&gt;
+                    Q &lt;= In_Dir &amp; Q(3 downto 1);
+
+                -- Carregamento paralelo
+                when "11" =&gt;
+                    Q &lt;= Paralelo;
+
+                when others =&gt;
+                    null;
+
+            end case;
+        end if;
+    end process;
+
+
+    -- ======================================
+    -- CONVERSAO BINARIO PARA DECIMAL
+    -- ======================================
+
+    Display &lt;= decimal7(Q);
+
+
+    -- ======================================
+    -- SAIDAS INDIVIDUAIS DAS DEZENAS
+    -- ======================================
+
+    DEZ_A &lt;= Display(13);
+    DEZ_B &lt;= Display(12);
+    DEZ_C &lt;= Display(11);
+    DEZ_D &lt;= Display(10);
+    DEZ_E &lt;= Display(9);
+    DEZ_F &lt;= Display(8);
+    DEZ_G &lt;= Display(7);
+
+
+    -- ======================================
+    -- SAIDAS INDIVIDUAIS DAS UNIDADES
+    -- ======================================
+
+    UNI_A &lt;= Display(6);
+    UNI_B &lt;= Display(5);
+    UNI_C &lt;= Display(4);
+    UNI_D &lt;= Display(3);
+    UNI_E &lt;= Display(2);
+    UNI_F &lt;= Display(1);
+    UNI_G &lt;= Display(0);
+
+end RTL;
+</vhdl>
+  <vhdl appearance="logisim_evolution" name="Conversor_Universal_8bits">
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity Conversor_Universal_8bits is
+    port (
+        CLK       : in std_logic;
+        Clear_N   : in std_logic;
+        S1        : in std_logic;
+        S0        : in std_logic;
+        In_Esq    : in std_logic;
+        In_Dir    : in std_logic;
+
+        -- Entradas decimais do grupo H
+        H_A0      : in std_logic;
+        H_A1      : in std_logic;
+        H_A2      : in std_logic;
+        H_A3      : in std_logic;
+        H_A4      : in std_logic;
+        H_A5      : in std_logic;
+        H_A6      : in std_logic;
+        H_A7      : in std_logic;
+        H_A8      : in std_logic;
+        H_A9      : in std_logic;
+
+        -- Entradas decimais do grupo L
+        L_A0      : in std_logic;
+        L_A1      : in std_logic;
+        L_A2      : in std_logic;
+        L_A3      : in std_logic;
+        L_A4      : in std_logic;
+        L_A5      : in std_logic;
+        L_A6      : in std_logic;
+        L_A7      : in std_logic;
+        L_A8      : in std_logic;
+        L_A9      : in std_logic;
+
+        -- Display das dezenas H
+        H_DEZ_A   : out std_logic;
+        H_DEZ_B   : out std_logic;
+        H_DEZ_C   : out std_logic;
+        H_DEZ_D   : out std_logic;
+        H_DEZ_E   : out std_logic;
+        H_DEZ_F   : out std_logic;
+        H_DEZ_G   : out std_logic;
+
+        -- Display das unidades H
+        H_UNI_A   : out std_logic;
+        H_UNI_B   : out std_logic;
+        H_UNI_C   : out std_logic;
+        H_UNI_D   : out std_logic;
+        H_UNI_E   : out std_logic;
+        H_UNI_F   : out std_logic;
+        H_UNI_G   : out std_logic;
+
+        -- Display das dezenas L
+        L_DEZ_A   : out std_logic;
+        L_DEZ_B   : out std_logic;
+        L_DEZ_C   : out std_logic;
+        L_DEZ_D   : out std_logic;
+        L_DEZ_E   : out std_logic;
+        L_DEZ_F   : out std_logic;
+        L_DEZ_G   : out std_logic;
+
+        -- Display das unidades L
+        L_UNI_A   : out std_logic;
+        L_UNI_B   : out std_logic;
+        L_UNI_C   : out std_logic;
+        L_UNI_D   : out std_logic;
+        L_UNI_E   : out std_logic;
+        L_UNI_F   : out std_logic;
+        L_UNI_G   : out std_logic
+    );
+end Conversor_Universal_8bits;
+
+
+architecture RTL of Conversor_Universal_8bits is
+
+    -- Registrador completo de 8 bits
+    signal Q : std_logic_vector(7 downto 0)
+        := "00000000";
+
+    -- Seletor das operacoes
+    signal Sel : std_logic_vector(1 downto 0);
+
+    -- Entradas paralelas codificadas
+    signal Paralelo_H : std_logic_vector(3 downto 0);
+    signal Paralelo_L : std_logic_vector(3 downto 0);
+
+    -- Sinais internos dos displays
+    signal Display_H : std_logic_vector(13 downto 0);
+    signal Display_L : std_logic_vector(13 downto 0);
+
+    -- DECODIFICADOR DE 7 SEGMENTOS
+
+    function digito7(
+        B : std_logic_vector(3 downto 0)
+    ) return std_logic_vector is
+    begin
+        case B is
+            when "0000" =&gt; return "1111110";
+            when "0001" =&gt; return "0110000";
+            when "0010" =&gt; return "1101101";
+            when "0011" =&gt; return "1111001";
+            when "0100" =&gt; return "0110011";
+            when "0101" =&gt; return "1011011";
+            when "0110" =&gt; return "1011111";
+            when "0111" =&gt; return "1110000";
+            when "1000" =&gt; return "1111111";
+            when "1001" =&gt; return "1111011";
+            when others =&gt; return "0000000";
+        end case;
+    end function;
+
+    function decimal7(
+        B : std_logic_vector(3 downto 0)
+    ) return std_logic_vector is
+
+        variable D : std_logic_vector(3 downto 0);
+        variable U : std_logic_vector(3 downto 0);
+
+    begin
+        D := "0000";
+
+        case B is
+            when "1010" =&gt;
+                D := "0001";
+                U := "0000"; -- 10
+
+            when "1011" =&gt;
+                D := "0001";
+                U := "0001"; -- 11
+
+            when "1100" =&gt;
+                D := "0001";
+                U := "0010"; -- 12
+
+            when "1101" =&gt;
+                D := "0001";
+                U := "0011"; -- 13
+
+            when "1110" =&gt;
+                D := "0001";
+                U := "0100"; -- 14
+
+            when "1111" =&gt;
+                D := "0001";
+                U := "0101"; -- 15
+
+            when others =&gt;
+                U := B;
+        end case;
+
+        return digito7(D) &amp; digito7(U);
+    end function;
+
+begin
+
+    -- CONTROLE DAS OPERACOES
+
+    Sel &lt;= S1 &amp; S0;
+    
+    -- CODIFICADOR DECIMAL DO GRUPO H
+
+    Paralelo_H(0) &lt;= H_A1 or H_A3 or H_A5
+                     or H_A7 or H_A9;
+
+    Paralelo_H(1) &lt;= H_A2 or H_A3
+                     or H_A6 or H_A7;
+
+    Paralelo_H(2) &lt;= H_A4 or H_A5
+                     or H_A6 or H_A7;
+
+    Paralelo_H(3) &lt;= H_A8 or H_A9;
+    
+    -- CODIFICADOR DECIMAL DO GRUPO L
+
+    Paralelo_L(0) &lt;= L_A1 or L_A3 or L_A5
+                     or L_A7 or L_A9;
+
+    Paralelo_L(1) &lt;= L_A2 or L_A3
+                     or L_A6 or L_A7;
+
+    Paralelo_L(2) &lt;= L_A4 or L_A5
+                     or L_A6 or L_A7;
+
+    Paralelo_L(3) &lt;= L_A8 or L_A9;
+
+    -- REGISTRADOR UNIVERSAL DE 8 BITS
+
+    process(CLK, Clear_N)
+    begin
+
+        -- Reset ativo em nivel alto
+        if Clear_N = '1' then
+            Q &lt;= "00000000";
+
+        elsif rising_edge(CLK) then
+
+            case Sel is
+
+                -- Manter valor
+                when "00" =&gt;
+                    null;
+
+                -- Deslocar para esquerda
+                when "01" =&gt;
+                    Q &lt;= Q(6 downto 0) &amp; In_Esq;
+
+                -- Deslocar para direita
+                when "10" =&gt;
+                    Q &lt;= In_Dir &amp; Q(7 downto 1);
+
+                -- Carregamento paralelo
+                when "11" =&gt;
+                    Q &lt;= Paralelo_H &amp; Paralelo_L;
+
+                when others =&gt;
+                    null;
+
+            end case;
+        end if;
+    end process;
+
+    -- CONVERSAO DOS GRUPOS PARA DECIMAL
+
+    Display_H &lt;= decimal7(Q(7 downto 4));
+    Display_L &lt;= decimal7(Q(3 downto 0));
+
+    -- SAIDAS DAS DEZENAS H
+
+    H_DEZ_A &lt;= Display_H(13);
+    H_DEZ_B &lt;= Display_H(12);
+    H_DEZ_C &lt;= Display_H(11);
+    H_DEZ_D &lt;= Display_H(10);
+    H_DEZ_E &lt;= Display_H(9);
+    H_DEZ_F &lt;= Display_H(8);
+    H_DEZ_G &lt;= Display_H(7);
+
+    -- SAIDAS DAS UNIDADES H
+
+    H_UNI_A &lt;= Display_H(6);
+    H_UNI_B &lt;= Display_H(5);
+    H_UNI_C &lt;= Display_H(4);
+    H_UNI_D &lt;= Display_H(3);
+    H_UNI_E &lt;= Display_H(2);
+    H_UNI_F &lt;= Display_H(1);
+    H_UNI_G &lt;= Display_H(0);
+
+    -- SAIDAS DAS DEZENAS L
+
+    L_DEZ_A &lt;= Display_L(13);
+    L_DEZ_B &lt;= Display_L(12);
+    L_DEZ_C &lt;= Display_L(11);
+    L_DEZ_D &lt;= Display_L(10);
+    L_DEZ_E &lt;= Display_L(9);
+    L_DEZ_F &lt;= Display_L(8);
+    L_DEZ_G &lt;= Display_L(7);
+
+    -- SAIDAS DAS UNIDADES L
+
+    L_UNI_A &lt;= Display_L(6);
+    L_UNI_B &lt;= Display_L(5);
+    L_UNI_C &lt;= Display_L(4);
+    L_UNI_D &lt;= Display_L(3);
+    L_UNI_E &lt;= Display_L(2);
+    L_UNI_F &lt;= Display_L(1);
+    L_UNI_G &lt;= Display_L(0);
+
+end RTL;
+</vhdl>
+</project>

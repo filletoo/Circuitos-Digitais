@@ -1,0 +1,2425 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<project source="5.0.0" version="1.0">
+  This file is intended to be loaded by Logisim-evolution v5.0.0(https://github.com/logisim-evolution/).
+
+  <lib desc="#Wiring" name="0">
+    <tool name="Pin">
+      <a name="appearance" val="classic"/>
+    </tool>
+    <tool name="Tunnel">
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </tool>
+  </lib>
+  <lib desc="#Gates" name="1"/>
+  <lib desc="#Plexers" name="2"/>
+  <lib desc="#Arithmetic" name="3"/>
+  <lib desc="#FPArithmetic" name="4"/>
+  <lib desc="#Memory" name="5"/>
+  <lib desc="#I/O" name="6"/>
+  <lib desc="#TTL" name="7"/>
+  <lib desc="#TCL" name="8"/>
+  <lib desc="#Base" name="9"/>
+  <lib desc="#BFH-Praktika" name="10"/>
+  <lib desc="#Input/Output-Extra" name="11"/>
+  <lib desc="#Soc" name="12"/>
+  <main name="main"/>
+  <options>
+    <a name="gateUndefined" val="ignore"/>
+    <a name="simlimit" val="1000"/>
+    <a name="simrand" val="0"/>
+  </options>
+  <mappings/>
+  <toolbar/>
+  <circuit name="main">
+    <a name="appearance" val="logisim_evolution"/>
+    <a name="circuit" val="main"/>
+    <a name="circuitnamedboxfixedsize" val="true"/>
+    <a name="simulationFrequency" val="1.0"/>
+    <comp lib="0" loc="(1030,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1030,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1030,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1040,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1040,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1040,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1050,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1050,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1050,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1060,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1060,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1060,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1080,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MDc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1100,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1100,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1100,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MDb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1130,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1130,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1130,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1140,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1140,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1140,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1150,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1150,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1150,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1160,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1160,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1160,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1180,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MUc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1090)" name="Tunnel">
+      <a name="label" val="Da1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1110)" name="Tunnel">
+      <a name="label" val="Db1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1130)" name="Tunnel">
+      <a name="label" val="Dc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1150)" name="Tunnel">
+      <a name="label" val="Dd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1170)" name="Tunnel">
+      <a name="label" val="De1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1190)" name="Tunnel">
+      <a name="label" val="Df1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1210)" name="Tunnel">
+      <a name="label" val="Dg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1230)" name="Tunnel">
+      <a name="label" val="Ua1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1250)" name="Tunnel">
+      <a name="label" val="Ub1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1270)" name="Tunnel">
+      <a name="label" val="Uc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1290)" name="Tunnel">
+      <a name="label" val="Ud1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1310)" name="Tunnel">
+      <a name="label" val="Ue1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1330)" name="Tunnel">
+      <a name="label" val="Uf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1350)" name="Tunnel">
+      <a name="label" val="Ug1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1370)" name="Tunnel">
+      <a name="label" val="MDa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1390)" name="Tunnel">
+      <a name="label" val="MDb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1410)" name="Tunnel">
+      <a name="label" val="MDc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1430)" name="Tunnel">
+      <a name="label" val="MDd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1450)" name="Tunnel">
+      <a name="label" val="MDe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1470)" name="Tunnel">
+      <a name="label" val="MDf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1490)" name="Tunnel">
+      <a name="label" val="MDg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1510)" name="Tunnel">
+      <a name="label" val="MUa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1530)" name="Tunnel">
+      <a name="label" val="MUb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1550)" name="Tunnel">
+      <a name="label" val="MUc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1570)" name="Tunnel">
+      <a name="label" val="MUd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1590)" name="Tunnel">
+      <a name="label" val="MUe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1610)" name="Tunnel">
+      <a name="label" val="MUf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1630)" name="Tunnel">
+      <a name="label" val="MUg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1650)" name="Tunnel">
+      <a name="label" val="NDa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1670)" name="Tunnel">
+      <a name="label" val="NDb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1690)" name="Tunnel">
+      <a name="label" val="NDc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1710)" name="Tunnel">
+      <a name="label" val="NDd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1730)" name="Tunnel">
+      <a name="label" val="NDe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1750)" name="Tunnel">
+      <a name="label" val="NDf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1770)" name="Tunnel">
+      <a name="label" val="NDg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1790)" name="Tunnel">
+      <a name="label" val="NUa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1810)" name="Tunnel">
+      <a name="label" val="NUb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1830)" name="Tunnel">
+      <a name="label" val="NUc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1850)" name="Tunnel">
+      <a name="label" val="NUd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1870)" name="Tunnel">
+      <a name="label" val="NUe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1890)" name="Tunnel">
+      <a name="label" val="NUf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1190,1910)" name="Tunnel">
+      <a name="label" val="NUg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1200,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1200,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1200,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="MUb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1270,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Dg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1270,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Dg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1270,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Dg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1280,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="De"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1280,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="De1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1280,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="De2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1290,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Df"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1290,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Df1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1290,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Df2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1300,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1300,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1300,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Da"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Da1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Da2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1320,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Dc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1340,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Db"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1340,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Db1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1340,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Db2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1370,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ug"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1370,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ug1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1370,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ug2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1380,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ue"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1380,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ue1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1380,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ue2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1390,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Uf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1390,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Uf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1390,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Uf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1400,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ud"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1400,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ud1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1400,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Ud2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ua"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Uc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ua1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Uc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ua2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1420,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="Uc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1440,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ub"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1440,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ub1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1440,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="Ub2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1510,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1510,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1510,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1110)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLR"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1130)" name="Constant">
+      <a name="value" val="0x0"/>
+    </comp>
+    <comp lib="0" loc="(1520,1150)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1170)" name="Constant"/>
+    <comp lib="0" loc="(1520,1190)" name="Constant"/>
+    <comp lib="0" loc="(1520,1210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1290)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1370)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1390)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1430)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1450)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ND"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1490)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NE"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1530)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1550)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1570)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1590)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1610)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1630)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1650)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1670)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1690)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1710)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1730)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1750)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1770)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1790)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MD"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1810)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ME"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,1830)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1520,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1530,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1530,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1530,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1540,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1540,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1540,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1560,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NDc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1580,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1580,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1580,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NDb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1610,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1610,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUg1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1610,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1620,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1620,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUe1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1620,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1630,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1630,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUf1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1630,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1640,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1640,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUd1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1640,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,130)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,230)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,340)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUa1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,440)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUc1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,550)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1660,650)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NUc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1680,140)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1680,350)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUb1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1680,560)" name="Tunnel">
+      <a name="facing" val="south"/>
+      <a name="label" val="NUb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1090)" name="Tunnel">
+      <a name="label" val="Da2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1110)" name="Tunnel">
+      <a name="label" val="Db2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1130)" name="Tunnel">
+      <a name="label" val="Dc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1150)" name="Tunnel">
+      <a name="label" val="Dd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1170)" name="Tunnel">
+      <a name="label" val="De2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1190)" name="Tunnel">
+      <a name="label" val="Df2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1210)" name="Tunnel">
+      <a name="label" val="Dg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1230)" name="Tunnel">
+      <a name="label" val="Ua2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1250)" name="Tunnel">
+      <a name="label" val="Ub2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1270)" name="Tunnel">
+      <a name="label" val="Uc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1290)" name="Tunnel">
+      <a name="label" val="Ud2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1310)" name="Tunnel">
+      <a name="label" val="Ue2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1330)" name="Tunnel">
+      <a name="label" val="Uf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1350)" name="Tunnel">
+      <a name="label" val="Ug2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1370)" name="Tunnel">
+      <a name="label" val="NDa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1390)" name="Tunnel">
+      <a name="label" val="NDb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1410)" name="Tunnel">
+      <a name="label" val="NDc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1430)" name="Tunnel">
+      <a name="label" val="NDd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1450)" name="Tunnel">
+      <a name="label" val="NDe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1470)" name="Tunnel">
+      <a name="label" val="NDf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1490)" name="Tunnel">
+      <a name="label" val="NDg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1510)" name="Tunnel">
+      <a name="label" val="NUa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1530)" name="Tunnel">
+      <a name="label" val="NUb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1550)" name="Tunnel">
+      <a name="label" val="NUc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1570)" name="Tunnel">
+      <a name="label" val="NUd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1590)" name="Tunnel">
+      <a name="label" val="NUe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1610)" name="Tunnel">
+      <a name="label" val="NUf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1630)" name="Tunnel">
+      <a name="label" val="NUg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1650)" name="Tunnel">
+      <a name="label" val="MDa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1670)" name="Tunnel">
+      <a name="label" val="MDb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1690)" name="Tunnel">
+      <a name="label" val="MDc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1710)" name="Tunnel">
+      <a name="label" val="MDd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1730)" name="Tunnel">
+      <a name="label" val="MDe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1750)" name="Tunnel">
+      <a name="label" val="MDf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1770)" name="Tunnel">
+      <a name="label" val="MDg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1790)" name="Tunnel">
+      <a name="label" val="MUa2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1810)" name="Tunnel">
+      <a name="label" val="MUb2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1830)" name="Tunnel">
+      <a name="label" val="MUc2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1850)" name="Tunnel">
+      <a name="label" val="MUd2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1870)" name="Tunnel">
+      <a name="label" val="MUe2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1890)" name="Tunnel">
+      <a name="label" val="MUf2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(1740,1910)" name="Tunnel">
+      <a name="label" val="MUg2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(260,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M0"/>
+    </comp>
+    <comp lib="0" loc="(260,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(260,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N0"/>
+    </comp>
+    <comp lib="0" loc="(260,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(290,490)" name="Clock">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="CLK"/>
+    </comp>
+    <comp lib="0" loc="(290,490)" name="Tunnel">
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(290,520)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="INVERSOR"/>
+    </comp>
+    <comp lib="0" loc="(290,520)" name="Tunnel">
+      <a name="label" val="X"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(290,550)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="label" val="CLR"/>
+    </comp>
+    <comp lib="0" loc="(290,550)" name="Tunnel">
+      <a name="label" val="CLR"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(300,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M1"/>
+    </comp>
+    <comp lib="0" loc="(300,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(300,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N1"/>
+    </comp>
+    <comp lib="0" loc="(300,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(340,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M2"/>
+    </comp>
+    <comp lib="0" loc="(340,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(340,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N2"/>
+    </comp>
+    <comp lib="0" loc="(340,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(380,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M3"/>
+    </comp>
+    <comp lib="0" loc="(380,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(380,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N3"/>
+    </comp>
+    <comp lib="0" loc="(380,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLK"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1110)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1130)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="CLR"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1150)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1170)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1190)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1290)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1370)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1390)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1410)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ND"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1430)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NE"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1450)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1490)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1530)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1550)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1570)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1590)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1610)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1630)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1650)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1670)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1690)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1710)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1730)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MD"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1750)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ME"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(410,1770)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(420,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M4"/>
+    </comp>
+    <comp lib="0" loc="(420,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(420,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N4"/>
+    </comp>
+    <comp lib="0" loc="(420,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(460,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M5"/>
+    </comp>
+    <comp lib="0" loc="(460,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(460,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N5"/>
+    </comp>
+    <comp lib="0" loc="(460,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(500,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M6"/>
+    </comp>
+    <comp lib="0" loc="(500,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(500,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N6"/>
+    </comp>
+    <comp lib="0" loc="(500,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(540,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M7"/>
+    </comp>
+    <comp lib="0" loc="(540,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(540,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N7"/>
+    </comp>
+    <comp lib="0" loc="(540,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(580,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M8"/>
+    </comp>
+    <comp lib="0" loc="(580,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(580,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N8"/>
+    </comp>
+    <comp lib="0" loc="(580,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(620,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M9"/>
+    </comp>
+    <comp lib="0" loc="(620,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="M9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(620,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N9"/>
+    </comp>
+    <comp lib="0" loc="(620,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="N9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1090)" name="Tunnel">
+      <a name="label" val="Ua"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1110)" name="Tunnel">
+      <a name="label" val="Ub"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1130)" name="Tunnel">
+      <a name="label" val="Uc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1150)" name="Tunnel">
+      <a name="label" val="Ud"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1170)" name="Tunnel">
+      <a name="label" val="Ue"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1190)" name="Tunnel">
+      <a name="label" val="Uf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1210)" name="Tunnel">
+      <a name="label" val="Ug"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1230)" name="Tunnel">
+      <a name="label" val="Da"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1250)" name="Tunnel">
+      <a name="label" val="Db"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1270)" name="Tunnel">
+      <a name="label" val="Dc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1290)" name="Tunnel">
+      <a name="label" val="Dd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1310)" name="Tunnel">
+      <a name="label" val="De"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1330)" name="Tunnel">
+      <a name="label" val="Df"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1350)" name="Tunnel">
+      <a name="label" val="Dg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1370)" name="Tunnel">
+      <a name="label" val="NUa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1390)" name="Tunnel">
+      <a name="label" val="NUb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1410)" name="Tunnel">
+      <a name="label" val="NUc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1430)" name="Tunnel">
+      <a name="label" val="NUd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1450)" name="Tunnel">
+      <a name="label" val="NUe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1470)" name="Tunnel">
+      <a name="label" val="NUf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1490)" name="Tunnel">
+      <a name="label" val="NUg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1510)" name="Tunnel">
+      <a name="label" val="NDa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1530)" name="Tunnel">
+      <a name="label" val="NDb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1550)" name="Tunnel">
+      <a name="label" val="NDc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1570)" name="Tunnel">
+      <a name="label" val="NDd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1590)" name="Tunnel">
+      <a name="label" val="NDe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1610)" name="Tunnel">
+      <a name="label" val="NDf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1630)" name="Tunnel">
+      <a name="label" val="NDg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1650)" name="Tunnel">
+      <a name="label" val="MUa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1670)" name="Tunnel">
+      <a name="label" val="MUb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1690)" name="Tunnel">
+      <a name="label" val="MUc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1710)" name="Tunnel">
+      <a name="label" val="MUd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1730)" name="Tunnel">
+      <a name="label" val="MUe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1750)" name="Tunnel">
+      <a name="label" val="MUf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1770)" name="Tunnel">
+      <a name="label" val="MUg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1790)" name="Tunnel">
+      <a name="label" val="MDa"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1810)" name="Tunnel">
+      <a name="label" val="MDb"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1830)" name="Tunnel">
+      <a name="label" val="MDc"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1850)" name="Tunnel">
+      <a name="label" val="MDd"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1870)" name="Tunnel">
+      <a name="label" val="MDe"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1890)" name="Tunnel">
+      <a name="label" val="MDf"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(630,1910)" name="Tunnel">
+      <a name="label" val="MDg"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(660,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M10"/>
+    </comp>
+    <comp lib="0" loc="(660,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(660,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N10"/>
+    </comp>
+    <comp lib="0" loc="(660,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(700,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M11"/>
+    </comp>
+    <comp lib="0" loc="(700,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(700,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N11"/>
+    </comp>
+    <comp lib="0" loc="(700,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(740,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M12"/>
+    </comp>
+    <comp lib="0" loc="(740,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(740,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N12"/>
+    </comp>
+    <comp lib="0" loc="(740,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(780,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M13"/>
+    </comp>
+    <comp lib="0" loc="(780,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MD"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(780,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N13"/>
+    </comp>
+    <comp lib="0" loc="(780,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="ND"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(820,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M14"/>
+    </comp>
+    <comp lib="0" loc="(820,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="ME"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(820,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N14"/>
+    </comp>
+    <comp lib="0" loc="(820,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NE"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(860,180)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="M15"/>
+    </comp>
+    <comp lib="0" loc="(860,180)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="MF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(860,330)" name="Pin">
+      <a name="appearance" val="NewPins"/>
+      <a name="facing" val="south"/>
+      <a name="label" val="N15"/>
+    </comp>
+    <comp lib="0" loc="(860,330)" name="Tunnel">
+      <a name="facing" val="north"/>
+      <a name="label" val="NF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1090)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1110)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1130)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1150)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1170)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1190)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1210)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1230)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1250)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1270)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="M9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1290)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1310)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1330)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1350)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MD"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1370)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ME"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1390)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="MF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1410)" name="Constant"/>
+    <comp lib="0" loc="(970,1430)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N0"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1450)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N1"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1470)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N2"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1490)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N3"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1510)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N4"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1530)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N5"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1550)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N6"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1570)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N7"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1590)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N8"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1610)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="N9"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1630)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NA"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1650)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NB"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1670)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NC"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1690)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="ND"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1710)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NE"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1730)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="NF"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="0" loc="(970,1750)" name="Tunnel">
+      <a name="facing" val="east"/>
+      <a name="label" val="X"/>
+      <a name="labelfont" val="SansSerif bold 6"/>
+    </comp>
+    <comp lib="6" loc="(1050,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1050,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1050,570)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1150,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1150,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1150,570)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1290,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1290,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1290,570)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1390,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1390,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1390,570)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1530,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1530,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1530,570)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1630,150)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1630,360)" name="7-Segment Display"/>
+    <comp lib="6" loc="(1630,570)" name="7-Segment Display"/>
+    <comp lib="9" loc="(1075,1055)" name="Text">
+      <a name="text" val="CI"/>
+    </comp>
+    <comp lib="9" loc="(1110,300)" name="Text">
+      <a name="text" val="M"/>
+    </comp>
+    <comp lib="9" loc="(1110,510)" name="Text">
+      <a name="text" val="M"/>
+    </comp>
+    <comp lib="9" loc="(1110,90)" name="Text">
+      <a name="text" val="M"/>
+    </comp>
+    <comp lib="9" loc="(1350,90)" name="Text">
+      <a name="text" val="CONTADOR"/>
+    </comp>
+    <comp lib="9" loc="(1355,300)" name="Text">
+      <a name="text" val="CONTADOR"/>
+    </comp>
+    <comp lib="9" loc="(1355,510)" name="Text">
+      <a name="text" val="CONTADOR"/>
+    </comp>
+    <comp lib="9" loc="(1590,305)" name="Text">
+      <a name="text" val="N"/>
+    </comp>
+    <comp lib="9" loc="(1590,510)" name="Text">
+      <a name="text" val="N"/>
+    </comp>
+    <comp lib="9" loc="(1590,90)" name="Text">
+      <a name="text" val="N"/>
+    </comp>
+    <comp lib="9" loc="(1630,1055)" name="Text">
+      <a name="text" val="VHDL"/>
+    </comp>
+    <comp lib="9" loc="(280,460)" name="Text">
+      <a name="text" val="CONTROLE"/>
+    </comp>
+    <comp lib="9" loc="(480,635)" name="Text">
+      <a name="text" val="OBS: Acione o Clear durante mudanças em X e nos limites"/>
+    </comp>
+    <comp lib="9" loc="(515,1060)" name="Text">
+      <a name="text" val="PL"/>
+    </comp>
+    <comp lib="9" loc="(525,490)" name="Text">
+      <a name="text" val="INVERSOR=0: Contagem crescente"/>
+    </comp>
+    <comp lib="9" loc="(535,520)" name="Text">
+      <a name="text" val="INVERSOR=1: Contagem decrescente"/>
+    </comp>
+    <comp lib="9" loc="(555,105)" name="Text">
+      <a name="text" val="M"/>
+    </comp>
+    <comp lib="9" loc="(555,255)" name="Text">
+      <a name="text" val="N"/>
+    </comp>
+    <comp lib="9" loc="(950,185)" name="Text">
+      <a name="text" val="PL"/>
+    </comp>
+    <comp lib="9" loc="(950,390)" name="Text">
+      <a name="text" val="CI"/>
+    </comp>
+    <comp lib="9" loc="(955,610)" name="Text">
+      <a name="text" val="VHDL"/>
+    </comp>
+    <wire from="(1030,140)" to="(1030,150)"/>
+    <wire from="(1030,150)" to="(1050,150)"/>
+    <wire from="(1030,350)" to="(1030,360)"/>
+    <wire from="(1030,360)" to="(1050,360)"/>
+    <wire from="(1030,560)" to="(1030,570)"/>
+    <wire from="(1030,570)" to="(1050,570)"/>
+    <wire from="(1040,220)" to="(1040,230)"/>
+    <wire from="(1040,220)" to="(1050,220)"/>
+    <wire from="(1040,430)" to="(1040,440)"/>
+    <wire from="(1040,430)" to="(1050,430)"/>
+    <wire from="(1040,640)" to="(1040,650)"/>
+    <wire from="(1040,640)" to="(1050,640)"/>
+    <wire from="(1050,130)" to="(1050,140)"/>
+    <wire from="(1050,140)" to="(1060,140)"/>
+    <wire from="(1050,210)" to="(1050,220)"/>
+    <wire from="(1050,340)" to="(1050,350)"/>
+    <wire from="(1050,350)" to="(1060,350)"/>
+    <wire from="(1050,420)" to="(1050,430)"/>
+    <wire from="(1050,550)" to="(1050,560)"/>
+    <wire from="(1050,560)" to="(1060,560)"/>
+    <wire from="(1050,630)" to="(1050,640)"/>
+    <wire from="(1060,140)" to="(1060,150)"/>
+    <wire from="(1060,210)" to="(1060,230)"/>
+    <wire from="(1060,350)" to="(1060,360)"/>
+    <wire from="(1060,420)" to="(1060,440)"/>
+    <wire from="(1060,560)" to="(1060,570)"/>
+    <wire from="(1060,630)" to="(1060,650)"/>
+    <wire from="(1070,140)" to="(1070,150)"/>
+    <wire from="(1070,140)" to="(1080,140)"/>
+    <wire from="(1070,210)" to="(1070,220)"/>
+    <wire from="(1070,220)" to="(1080,220)"/>
+    <wire from="(1070,350)" to="(1070,360)"/>
+    <wire from="(1070,350)" to="(1080,350)"/>
+    <wire from="(1070,420)" to="(1070,430)"/>
+    <wire from="(1070,430)" to="(1080,430)"/>
+    <wire from="(1070,560)" to="(1070,570)"/>
+    <wire from="(1070,560)" to="(1080,560)"/>
+    <wire from="(1070,630)" to="(1070,640)"/>
+    <wire from="(1070,640)" to="(1080,640)"/>
+    <wire from="(1080,130)" to="(1080,140)"/>
+    <wire from="(1080,150)" to="(1100,150)"/>
+    <wire from="(1080,220)" to="(1080,230)"/>
+    <wire from="(1080,340)" to="(1080,350)"/>
+    <wire from="(1080,360)" to="(1100,360)"/>
+    <wire from="(1080,430)" to="(1080,440)"/>
+    <wire from="(1080,550)" to="(1080,560)"/>
+    <wire from="(1080,570)" to="(1100,570)"/>
+    <wire from="(1080,640)" to="(1080,650)"/>
+    <wire from="(1100,140)" to="(1100,150)"/>
+    <wire from="(1100,350)" to="(1100,360)"/>
+    <wire from="(1100,560)" to="(1100,570)"/>
+    <wire from="(1130,140)" to="(1130,150)"/>
+    <wire from="(1130,150)" to="(1150,150)"/>
+    <wire from="(1130,350)" to="(1130,360)"/>
+    <wire from="(1130,360)" to="(1150,360)"/>
+    <wire from="(1130,560)" to="(1130,570)"/>
+    <wire from="(1130,570)" to="(1150,570)"/>
+    <wire from="(1140,220)" to="(1140,230)"/>
+    <wire from="(1140,220)" to="(1150,220)"/>
+    <wire from="(1140,430)" to="(1140,440)"/>
+    <wire from="(1140,430)" to="(1150,430)"/>
+    <wire from="(1140,640)" to="(1140,650)"/>
+    <wire from="(1140,640)" to="(1150,640)"/>
+    <wire from="(1150,130)" to="(1150,140)"/>
+    <wire from="(1150,140)" to="(1160,140)"/>
+    <wire from="(1150,210)" to="(1150,220)"/>
+    <wire from="(1150,340)" to="(1150,350)"/>
+    <wire from="(1150,350)" to="(1160,350)"/>
+    <wire from="(1150,420)" to="(1150,430)"/>
+    <wire from="(1150,550)" to="(1150,560)"/>
+    <wire from="(1150,560)" to="(1160,560)"/>
+    <wire from="(1150,630)" to="(1150,640)"/>
+    <wire from="(1160,140)" to="(1160,150)"/>
+    <wire from="(1160,210)" to="(1160,230)"/>
+    <wire from="(1160,350)" to="(1160,360)"/>
+    <wire from="(1160,420)" to="(1160,440)"/>
+    <wire from="(1160,560)" to="(1160,570)"/>
+    <wire from="(1160,630)" to="(1160,650)"/>
+    <wire from="(1170,140)" to="(1170,150)"/>
+    <wire from="(1170,140)" to="(1180,140)"/>
+    <wire from="(1170,210)" to="(1170,220)"/>
+    <wire from="(1170,220)" to="(1180,220)"/>
+    <wire from="(1170,350)" to="(1170,360)"/>
+    <wire from="(1170,350)" to="(1180,350)"/>
+    <wire from="(1170,420)" to="(1170,430)"/>
+    <wire from="(1170,430)" to="(1180,430)"/>
+    <wire from="(1170,560)" to="(1170,570)"/>
+    <wire from="(1170,560)" to="(1180,560)"/>
+    <wire from="(1170,630)" to="(1170,640)"/>
+    <wire from="(1170,640)" to="(1180,640)"/>
+    <wire from="(1180,130)" to="(1180,140)"/>
+    <wire from="(1180,150)" to="(1200,150)"/>
+    <wire from="(1180,220)" to="(1180,230)"/>
+    <wire from="(1180,340)" to="(1180,350)"/>
+    <wire from="(1180,360)" to="(1200,360)"/>
+    <wire from="(1180,430)" to="(1180,440)"/>
+    <wire from="(1180,550)" to="(1180,560)"/>
+    <wire from="(1180,570)" to="(1200,570)"/>
+    <wire from="(1180,640)" to="(1180,650)"/>
+    <wire from="(1200,140)" to="(1200,150)"/>
+    <wire from="(1200,350)" to="(1200,360)"/>
+    <wire from="(1200,560)" to="(1200,570)"/>
+    <wire from="(1270,140)" to="(1270,150)"/>
+    <wire from="(1270,150)" to="(1290,150)"/>
+    <wire from="(1270,350)" to="(1270,360)"/>
+    <wire from="(1270,360)" to="(1290,360)"/>
+    <wire from="(1270,560)" to="(1270,570)"/>
+    <wire from="(1270,570)" to="(1290,570)"/>
+    <wire from="(1280,220)" to="(1280,230)"/>
+    <wire from="(1280,220)" to="(1290,220)"/>
+    <wire from="(1280,430)" to="(1280,440)"/>
+    <wire from="(1280,430)" to="(1290,430)"/>
+    <wire from="(1280,640)" to="(1280,650)"/>
+    <wire from="(1280,640)" to="(1290,640)"/>
+    <wire from="(1290,130)" to="(1290,140)"/>
+    <wire from="(1290,140)" to="(1300,140)"/>
+    <wire from="(1290,210)" to="(1290,220)"/>
+    <wire from="(1290,340)" to="(1290,350)"/>
+    <wire from="(1290,350)" to="(1300,350)"/>
+    <wire from="(1290,420)" to="(1290,430)"/>
+    <wire from="(1290,550)" to="(1290,560)"/>
+    <wire from="(1290,560)" to="(1300,560)"/>
+    <wire from="(1290,630)" to="(1290,640)"/>
+    <wire from="(1300,140)" to="(1300,150)"/>
+    <wire from="(1300,210)" to="(1300,230)"/>
+    <wire from="(1300,350)" to="(1300,360)"/>
+    <wire from="(1300,420)" to="(1300,440)"/>
+    <wire from="(1300,560)" to="(1300,570)"/>
+    <wire from="(1300,630)" to="(1300,650)"/>
+    <wire from="(1310,140)" to="(1310,150)"/>
+    <wire from="(1310,140)" to="(1320,140)"/>
+    <wire from="(1310,210)" to="(1310,220)"/>
+    <wire from="(1310,220)" to="(1320,220)"/>
+    <wire from="(1310,350)" to="(1310,360)"/>
+    <wire from="(1310,350)" to="(1320,350)"/>
+    <wire from="(1310,420)" to="(1310,430)"/>
+    <wire from="(1310,430)" to="(1320,430)"/>
+    <wire from="(1310,560)" to="(1310,570)"/>
+    <wire from="(1310,560)" to="(1320,560)"/>
+    <wire from="(1310,630)" to="(1310,640)"/>
+    <wire from="(1310,640)" to="(1320,640)"/>
+    <wire from="(1320,130)" to="(1320,140)"/>
+    <wire from="(1320,150)" to="(1340,150)"/>
+    <wire from="(1320,220)" to="(1320,230)"/>
+    <wire from="(1320,340)" to="(1320,350)"/>
+    <wire from="(1320,360)" to="(1340,360)"/>
+    <wire from="(1320,430)" to="(1320,440)"/>
+    <wire from="(1320,550)" to="(1320,560)"/>
+    <wire from="(1320,570)" to="(1340,570)"/>
+    <wire from="(1320,640)" to="(1320,650)"/>
+    <wire from="(1340,140)" to="(1340,150)"/>
+    <wire from="(1340,350)" to="(1340,360)"/>
+    <wire from="(1340,560)" to="(1340,570)"/>
+    <wire from="(1370,140)" to="(1370,150)"/>
+    <wire from="(1370,150)" to="(1390,150)"/>
+    <wire from="(1370,350)" to="(1370,360)"/>
+    <wire from="(1370,360)" to="(1390,360)"/>
+    <wire from="(1370,560)" to="(1370,570)"/>
+    <wire from="(1370,570)" to="(1390,570)"/>
+    <wire from="(1380,220)" to="(1380,230)"/>
+    <wire from="(1380,220)" to="(1390,220)"/>
+    <wire from="(1380,430)" to="(1380,440)"/>
+    <wire from="(1380,430)" to="(1390,430)"/>
+    <wire from="(1380,640)" to="(1380,650)"/>
+    <wire from="(1380,640)" to="(1390,640)"/>
+    <wire from="(1390,130)" to="(1390,140)"/>
+    <wire from="(1390,140)" to="(1400,140)"/>
+    <wire from="(1390,210)" to="(1390,220)"/>
+    <wire from="(1390,340)" to="(1390,350)"/>
+    <wire from="(1390,350)" to="(1400,350)"/>
+    <wire from="(1390,420)" to="(1390,430)"/>
+    <wire from="(1390,550)" to="(1390,560)"/>
+    <wire from="(1390,560)" to="(1400,560)"/>
+    <wire from="(1390,630)" to="(1390,640)"/>
+    <wire from="(1400,140)" to="(1400,150)"/>
+    <wire from="(1400,210)" to="(1400,230)"/>
+    <wire from="(1400,350)" to="(1400,360)"/>
+    <wire from="(1400,420)" to="(1400,440)"/>
+    <wire from="(1400,560)" to="(1400,570)"/>
+    <wire from="(1400,630)" to="(1400,650)"/>
+    <wire from="(1410,140)" to="(1410,150)"/>
+    <wire from="(1410,140)" to="(1420,140)"/>
+    <wire from="(1410,210)" to="(1410,220)"/>
+    <wire from="(1410,220)" to="(1420,220)"/>
+    <wire from="(1410,350)" to="(1410,360)"/>
+    <wire from="(1410,350)" to="(1420,350)"/>
+    <wire from="(1410,420)" to="(1410,430)"/>
+    <wire from="(1410,430)" to="(1420,430)"/>
+    <wire from="(1410,560)" to="(1410,570)"/>
+    <wire from="(1410,560)" to="(1420,560)"/>
+    <wire from="(1410,630)" to="(1410,640)"/>
+    <wire from="(1410,640)" to="(1420,640)"/>
+    <wire from="(1420,130)" to="(1420,140)"/>
+    <wire from="(1420,150)" to="(1440,150)"/>
+    <wire from="(1420,220)" to="(1420,230)"/>
+    <wire from="(1420,340)" to="(1420,350)"/>
+    <wire from="(1420,360)" to="(1440,360)"/>
+    <wire from="(1420,430)" to="(1420,440)"/>
+    <wire from="(1420,550)" to="(1420,560)"/>
+    <wire from="(1420,570)" to="(1440,570)"/>
+    <wire from="(1420,640)" to="(1420,650)"/>
+    <wire from="(1440,140)" to="(1440,150)"/>
+    <wire from="(1440,350)" to="(1440,360)"/>
+    <wire from="(1440,560)" to="(1440,570)"/>
+    <wire from="(1510,140)" to="(1510,150)"/>
+    <wire from="(1510,150)" to="(1530,150)"/>
+    <wire from="(1510,350)" to="(1510,360)"/>
+    <wire from="(1510,360)" to="(1530,360)"/>
+    <wire from="(1510,560)" to="(1510,570)"/>
+    <wire from="(1510,570)" to="(1530,570)"/>
+    <wire from="(1520,220)" to="(1520,230)"/>
+    <wire from="(1520,220)" to="(1530,220)"/>
+    <wire from="(1520,430)" to="(1520,440)"/>
+    <wire from="(1520,430)" to="(1530,430)"/>
+    <wire from="(1520,640)" to="(1520,650)"/>
+    <wire from="(1520,640)" to="(1530,640)"/>
+    <wire from="(1530,130)" to="(1530,140)"/>
+    <wire from="(1530,140)" to="(1540,140)"/>
+    <wire from="(1530,210)" to="(1530,220)"/>
+    <wire from="(1530,340)" to="(1530,350)"/>
+    <wire from="(1530,350)" to="(1540,350)"/>
+    <wire from="(1530,420)" to="(1530,430)"/>
+    <wire from="(1530,550)" to="(1530,560)"/>
+    <wire from="(1530,560)" to="(1540,560)"/>
+    <wire from="(1530,630)" to="(1530,640)"/>
+    <wire from="(1540,140)" to="(1540,150)"/>
+    <wire from="(1540,210)" to="(1540,230)"/>
+    <wire from="(1540,350)" to="(1540,360)"/>
+    <wire from="(1540,420)" to="(1540,440)"/>
+    <wire from="(1540,560)" to="(1540,570)"/>
+    <wire from="(1540,630)" to="(1540,650)"/>
+    <wire from="(1550,140)" to="(1550,150)"/>
+    <wire from="(1550,140)" to="(1560,140)"/>
+    <wire from="(1550,210)" to="(1550,220)"/>
+    <wire from="(1550,220)" to="(1560,220)"/>
+    <wire from="(1550,350)" to="(1550,360)"/>
+    <wire from="(1550,350)" to="(1560,350)"/>
+    <wire from="(1550,420)" to="(1550,430)"/>
+    <wire from="(1550,430)" to="(1560,430)"/>
+    <wire from="(1550,560)" to="(1550,570)"/>
+    <wire from="(1550,560)" to="(1560,560)"/>
+    <wire from="(1550,630)" to="(1550,640)"/>
+    <wire from="(1550,640)" to="(1560,640)"/>
+    <wire from="(1560,130)" to="(1560,140)"/>
+    <wire from="(1560,150)" to="(1580,150)"/>
+    <wire from="(1560,220)" to="(1560,230)"/>
+    <wire from="(1560,340)" to="(1560,350)"/>
+    <wire from="(1560,360)" to="(1580,360)"/>
+    <wire from="(1560,430)" to="(1560,440)"/>
+    <wire from="(1560,550)" to="(1560,560)"/>
+    <wire from="(1560,570)" to="(1580,570)"/>
+    <wire from="(1560,640)" to="(1560,650)"/>
+    <wire from="(1580,140)" to="(1580,150)"/>
+    <wire from="(1580,350)" to="(1580,360)"/>
+    <wire from="(1580,560)" to="(1580,570)"/>
+    <wire from="(1610,140)" to="(1610,150)"/>
+    <wire from="(1610,150)" to="(1630,150)"/>
+    <wire from="(1610,350)" to="(1610,360)"/>
+    <wire from="(1610,360)" to="(1630,360)"/>
+    <wire from="(1610,560)" to="(1610,570)"/>
+    <wire from="(1610,570)" to="(1630,570)"/>
+    <wire from="(1620,220)" to="(1620,230)"/>
+    <wire from="(1620,220)" to="(1630,220)"/>
+    <wire from="(1620,430)" to="(1620,440)"/>
+    <wire from="(1620,430)" to="(1630,430)"/>
+    <wire from="(1620,640)" to="(1620,650)"/>
+    <wire from="(1620,640)" to="(1630,640)"/>
+    <wire from="(1630,130)" to="(1630,140)"/>
+    <wire from="(1630,140)" to="(1640,140)"/>
+    <wire from="(1630,210)" to="(1630,220)"/>
+    <wire from="(1630,340)" to="(1630,350)"/>
+    <wire from="(1630,350)" to="(1640,350)"/>
+    <wire from="(1630,420)" to="(1630,430)"/>
+    <wire from="(1630,550)" to="(1630,560)"/>
+    <wire from="(1630,560)" to="(1640,560)"/>
+    <wire from="(1630,630)" to="(1630,640)"/>
+    <wire from="(1640,140)" to="(1640,150)"/>
+    <wire from="(1640,210)" to="(1640,230)"/>
+    <wire from="(1640,350)" to="(1640,360)"/>
+    <wire from="(1640,420)" to="(1640,440)"/>
+    <wire from="(1640,560)" to="(1640,570)"/>
+    <wire from="(1640,630)" to="(1640,650)"/>
+    <wire from="(1650,140)" to="(1650,150)"/>
+    <wire from="(1650,140)" to="(1660,140)"/>
+    <wire from="(1650,210)" to="(1650,220)"/>
+    <wire from="(1650,220)" to="(1660,220)"/>
+    <wire from="(1650,350)" to="(1650,360)"/>
+    <wire from="(1650,350)" to="(1660,350)"/>
+    <wire from="(1650,420)" to="(1650,430)"/>
+    <wire from="(1650,430)" to="(1660,430)"/>
+    <wire from="(1650,560)" to="(1650,570)"/>
+    <wire from="(1650,560)" to="(1660,560)"/>
+    <wire from="(1650,630)" to="(1650,640)"/>
+    <wire from="(1650,640)" to="(1660,640)"/>
+    <wire from="(1660,130)" to="(1660,140)"/>
+    <wire from="(1660,150)" to="(1680,150)"/>
+    <wire from="(1660,220)" to="(1660,230)"/>
+    <wire from="(1660,340)" to="(1660,350)"/>
+    <wire from="(1660,360)" to="(1680,360)"/>
+    <wire from="(1660,430)" to="(1660,440)"/>
+    <wire from="(1660,550)" to="(1660,560)"/>
+    <wire from="(1660,570)" to="(1680,570)"/>
+    <wire from="(1660,640)" to="(1660,650)"/>
+    <wire from="(1680,140)" to="(1680,150)"/>
+    <wire from="(1680,350)" to="(1680,360)"/>
+    <wire from="(1680,560)" to="(1680,570)"/>
+  </circuit>
+</project>
